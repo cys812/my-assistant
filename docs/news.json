@@ -1,33 +1,33 @@
 {
-  "updated": "2026-11-28T12:12:20.828Z",
+  "updated": "2026-11-28T20:29:16.668Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[뉴스13] 11월28일 다시보기",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194608nWB",
-        "date": "2026-11-28T10:46:12.000Z"
+        "title": "회계사 시험 뚫은 14세 누구?…일본서 '최연소 합격자' 탄생",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261128205350Et4",
+        "date": "2026-11-28T20:00:04.000Z"
       },
       {
-        "title": "[날씨] 내일 '서울 -1도' 영하권 추위…중부 한파특보",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194046dqA",
-        "date": "2026-11-28T10:40:48.000Z"
+        "title": "경북 경주 양남면서 산불…대응 1단계 발령",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129042835Yf6",
+        "date": "2026-11-28T19:28:36.000Z"
       },
       {
-        "title": "포스코 노사 임단협 잠정합의안 가결…65% 찬성",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194033VHP",
-        "date": "2026-11-28T10:40:33.000Z"
+        "title": "인천 십리포해수욕장 인근서 산불…대응1단계",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129025828uga",
+        "date": "2026-11-28T17:58:30.000Z"
       },
       {
-        "title": "\"北 북창 공군기지 3년 만에 운영 재개 정황 포착\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194008aNj",
-        "date": "2026-11-28T10:40:08.000Z"
+        "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 '불안'",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129020914NAJ",
+        "date": "2026-11-28T17:09:16.000Z"
       },
       {
-        "title": "김정은 또 '방중 임박설' 대두…G20 앞 전략적 소통 강화?",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193932RyT",
-        "date": "2026-11-28T10:39:35.000Z"
+        "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK",
+        "date": "2026-11-28T16:56:57.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-28T11:35:34.000Z"
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-28T18:01:05.000Z"
+      },
+      {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-28T16:53:20.000Z"
+      },
+      {
+        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+        "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-28T16:18:58.000Z"
       },
       {
         "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
         "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-28T11:18:37.000Z"
+        "date": "2026-11-28T14:10:01.000Z"
       },
       {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-28T10:34:58.000Z"
-      },
-      {
-        "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-        "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-28T07:31:14.000Z"
-      },
-      {
-        "title": "Eight killed in Peruvian military helicopter crash",
-        "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-28T04:19:16.000Z"
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-28T11:35:34.000Z"
       }
     ]
   }
