@@ -1,33 +1,33 @@
 {
-  "updated": "2026-11-29T18:07:47.635Z",
+  "updated": "2026-11-30T00:38:28.862Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "평창 목조 주택에서 화재…1시간 30분만에 진화",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202611300118309B6",
-        "date": "2026-11-29T16:18:30.000Z"
+        "title": "조희대 탄핵 관련 입장 나올까…잠시후 법관대표회의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130093515nRa",
+        "date": "2026-11-30T00:35:16.000Z"
       },
       {
-        "title": "경남 사천서 산불…소방당국 진화 중",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130011809YhA",
-        "date": "2026-11-29T16:18:11.000Z"
+        "title": "[날씨] 낮 최고 20도 포근…동해안 건조·강풍 산불 주의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130091526OgG",
+        "date": "2026-11-30T00:15:27.000Z"
       },
       {
-        "title": "군산 도시통합센터 화재…CCTV·버스정보 오류",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129223733iz4",
-        "date": "2026-11-29T13:37:35.000Z"
+        "title": "EBS 차기 사장 후보자 선출 '불발'…5분의 3 득표자 없어",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130091319u6F",
+        "date": "2026-11-30T00:13:20.000Z"
       },
       {
-        "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202611292112045XS",
-        "date": "2026-11-29T12:12:05.000Z"
+        "title": "코스피, 1.98% 오른 5,012.87에 출발…5,000피 탈환",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202611300911209HD",
+        "date": "2026-11-30T00:11:21.000Z"
       },
       {
-        "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202611292111421QF",
-        "date": "2026-11-29T12:11:44.000Z"
+        "title": "[속보] 코스피, 1.98% 오른 5,012.87 개장",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130091110HIR",
+        "date": "2026-11-30T00:11:10.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "엔지니어링 업황, 회복세 뚜렷…\"내년 더 좋아진다\"",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=23998",
+          "date": "2026-11-30T09:33:53.000Z"
+        },
+        {
+          "title": "재해예방대책 실시설계부터 반영 필수화 '초읽기'",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=23996",
+          "date": "2026-11-30T09:27:38.000Z"
+        },
+        {
+          "title": "희림, 잔지바르 빙구니 병원 건립 컨설턴트 선정",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=23995",
+          "date": "2026-11-30T09:20:19.000Z"
+        },
+        {
+          "title": "조달청 “BIM 활용 확대할 것”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=23994",
+          "date": "2026-11-30T09:05:28.000Z"
+        },
+        {
           "title": "커트라인 높아진 엔지니어링사…\"서성한도 중견사 탈락\"",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=23991",
           "date": "2026-11-27T17:50:24.000Z"
-        },
-        {
-          "title": "호남선 가수원~논산 고속화 노반 기본·실시 설계 종심제 발주",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=23988",
-          "date": "2026-11-27T14:39:28.000Z"
-        },
-        {
-          "title": "대영+KG, 진해신항 서컨 2단계 항만배후 조성공사 수주 유력",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=23987",
-          "date": "2026-11-27T13:49:01.000Z"
-        },
-        {
-          "title": "경북도, 서대구~의성 대구경북광역철도 포함 6개 사업 예타 통과",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=23986",
-          "date": "2026-11-27T10:49:42.000Z"
-        },
-        {
-          "title": "우상호·추미애 도지사 “포천~철원 고속도 예타 통과 필요”",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=23985",
-          "date": "2026-11-27T10:37:34.000Z"
         }
       ]
     }
@@ -101,6 +101,16 @@
     "label": "해외 · BBC World",
     "source": "BBC World",
     "items": [
+      {
+        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-29T21:25:49.000Z"
+      },
+      {
+        "title": "Harry Styles fan injured after falling from balcony at concert",
+        "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-11-29T21:00:57.000Z"
+      },
       {
         "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
         "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -115,16 +125,6 @@
         "title": "Switzerland votes to ease strict arms export rules",
         "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
         "date": "2026-11-29T14:09:46.000Z"
-      },
-      {
-        "title": "The Beach Boys co-founder Mike Love dies aged 85",
-        "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-29T10:50:34.000Z"
-      },
-      {
-        "title": "Why Spain's election is so important",
-        "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-29T08:41:47.000Z"
       }
     ]
   }
