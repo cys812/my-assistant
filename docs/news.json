@@ -1,33 +1,33 @@
 {
-  "updated": "2026-11-30T23:13:31.877Z",
+  "updated": "2026-12-01T12:02:46.313Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "모건스탠리 \"美증시, 다음 상승장 시작…저점 매수할 때\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201080906z4G",
-        "date": "2026-11-30T23:09:08.000Z"
+        "title": "이 대통령, '등산화 논란' 재차 반박…盧 소환하며 \"짜장 언론\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201204204rWn",
+        "date": "2026-12-01T11:42:06.000Z"
       },
       {
-        "title": "[날씨] 한낮 포근하지만 공기질 탁해…동해안 건조, 산불 주의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612010809034CF",
-        "date": "2026-11-30T23:09:04.000Z"
+        "title": "김정은 국빈방중에 北고위급 총집결…김여정, 회담 배석",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201204049Rur",
+        "date": "2026-12-01T11:40:50.000Z"
       },
       {
-        "title": "[속보] 흉기 피습 세종시 중학교 교직원 끝내 사망",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201080548pmg",
-        "date": "2026-11-30T23:05:49.000Z"
+        "title": "이 대통령, 대구 월배시장·월배신시장 방문…\"와 이리 좋노\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201203948Axz",
+        "date": "2026-12-01T11:39:50.000Z"
       },
       {
-        "title": "자폐스펙트럼 '강점' 활용…맞춤형 편의점 가보니 [출근길인터뷰]",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261201080501mfG",
-        "date": "2026-11-30T23:05:04.000Z"
+        "title": "김정은 국빈 방중 첫날…\"환영식 이어 정상회담\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261201203812EZi",
+        "date": "2026-12-01T11:38:14.000Z"
       },
       {
-        "title": "'마약과의 전면전'…경찰청, 오늘 전국 마약수사대장 회의 개최",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261201080219pkY",
-        "date": "2026-11-30T23:02:21.000Z"
+        "title": "[속보] 시진핑 \"원활한 인적·물적 왕래 위해 국경 인프라 건설 추진\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261201203553rev",
+        "date": "2026-12-01T11:35:55.000Z"
       }
     ]
   },
@@ -70,6 +70,21 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "다목적댐 저장된 물 활용 제도화 길 열리나",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24028",
+          "date": "2026-12-01T17:49:43.000Z"
+        },
+        {
+          "title": "“흑자도산 우려까지” 선금제도 발 업계 유동성 위기",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24025",
+          "date": "2026-12-01T16:09:45.000Z"
+        },
+        {
+          "title": "12월 1주 엔지니어링 주간 입낙찰 동향",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24024",
+          "date": "2026-12-01T15:47:55.000Z"
+        },
+        {
           "title": "위즈코어, 제조 AX 데이터 플랫폼 넥스폼-X 공개",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24019",
           "date": "2026-11-30T17:02:47.000Z"
@@ -78,21 +93,6 @@
           "title": "국토부, 다음달 7일 공항개발 종합계획 수립 공청회",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24017",
           "date": "2026-11-30T15:24:44.000Z"
-        },
-        {
-          "title": "도로공사, 구조물 정밀안전진단 발주…총 26건·410억원 규모",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24016",
-          "date": "2026-11-30T15:13:03.000Z"
-        },
-        {
-          "title": "서울시설공단, AI 교량 안전점검 장비 개발",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24015",
-          "date": "2026-11-30T15:07:11.000Z"
-        },
-        {
-          "title": "부산항만공사-ADB, 인도네시아 항만 디지털 전환 추진",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24014",
-          "date": "2026-11-30T14:52:09.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Kim Jong Un to visit China, says state media",
+        "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+        "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-01T11:36:02.000Z"
+      },
+      {
+        "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+        "link": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-01T11:29:49.000Z"
+      },
+      {
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-01T11:19:10.000Z"
+      },
+      {
+        "title": "French mother sentenced to 16 years for role as IS propagandist",
+        "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-01T11:16:35.000Z"
+      },
+      {
+        "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
         "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-30T22:11:04.000Z"
-      },
-      {
-        "title": "Estonia's border shutdown with Russia poses dilemma for families",
-        "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-30T22:03:24.000Z"
-      },
-      {
-        "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-        "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-30T20:25:07.000Z"
-      },
-      {
-        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-        "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-30T19:37:09.000Z"
-      },
-      {
-        "title": "What Spain's election means for Europe",
-        "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-11-30T19:23:04.000Z"
+        "date": "2026-12-01T10:46:38.000Z"
       }
     ]
   }
