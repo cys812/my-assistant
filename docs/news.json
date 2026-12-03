@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-02T10:37:03.899Z",
+  "updated": "2026-12-03T12:51:07.069Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "김정은, 베이징 이어 톈진행…내일 北 복귀할 듯",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261202193524Zjs",
-        "date": "2026-12-02T10:35:24.000Z"
+        "title": "이 대통령 \"내란 완전 종식…개헌 등 제도적 장치 마련\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203214813EgD",
+        "date": "2026-12-03T12:48:14.000Z"
       },
       {
-        "title": "러, 우크라 주재 외교관들에 거듭 철수 촉구",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261202192209I9p",
-        "date": "2026-12-02T10:22:11.000Z"
+        "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203214633tRd",
+        "date": "2026-12-03T12:46:34.000Z"
       },
       {
-        "title": "전주서 유치원 버스·SUV 충돌…어린이 등 22명 부상",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612021920052sG",
-        "date": "2026-12-02T10:20:05.000Z"
+        "title": "[이시각헤드라인] 12월 3일 뉴스투나잇",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203214057oF4",
+        "date": "2026-12-03T12:40:58.000Z"
       },
       {
-        "title": "차기 하나은행장에 강성묵 하나금융지주 부회장 내정",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261202191819sCb",
-        "date": "2026-12-02T10:18:20.000Z"
+        "title": "'나토 3위 병력' 폴란드 \"유럽 최대 50만 확보 목표\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203213552OfE",
+        "date": "2026-12-03T12:35:54.000Z"
       },
       {
-        "title": "버핏 사망에 美 정재계 애도…\"정직함에 존경받아\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612021906306Mo",
-        "date": "2026-12-02T10:06:31.000Z"
+        "title": "[날씨] 내일 출근길 '반짝 추위'…낮부터 다시 기온 올라",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612032132574d0",
+        "date": "2026-12-03T12:32:58.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
-          "title": "CTX 서대전역 연장, 국가철도망 반영",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24058",
-          "date": "2026-12-02T17:04:58.000Z"
+          "title": "“유동성 리스크 왜 외면하나” 선금 지급 비율 정상화 국민 청원 등장",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24067",
+          "date": "2026-12-03T20:34:36.000Z"
         },
         {
-          "title": "건설 관련 공제조합의 무소불위 권한, 결국 제도적 수술대 위로",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24053",
-          "date": "2026-12-02T12:22:52.000Z"
+          "title": "한국종합기술, 400MW급 해남 태양광발전사업 실시설계",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24066",
+          "date": "2026-12-03T20:03:09.000Z"
         },
         {
-          "title": "5차 국가철도망구축계획, 103조6,000억원대로 윤곽 나왔다",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24048",
-          "date": "2026-12-02T10:32:47.000Z"
+          "title": "서울 노후 하수관로 정비 예산 415억원 확보",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24065",
+          "date": "2026-12-03T16:36:59.000Z"
         },
         {
-          "title": "궤도·통신 빠진 1공구에 몰렸다…호남선 고속화 설계 3파전",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24046",
-          "date": "2026-12-02T09:46:36.000Z"
+          "title": "[신간]AI 시대! 엔지니어로 살아남기",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24064",
+          "date": "2026-12-03T15:53:33.000Z"
         },
         {
-          "title": "다목적댐 저장된 물 활용 제도화 길 열리나",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24028",
-          "date": "2026-12-01T17:49:43.000Z"
+          "title": "엔지니어링협회, AI·PMC 국제계약 공동 세미나 개최",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24062",
+          "date": "2026-12-03T09:58:29.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T10:18:44.000Z"
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T12:24:39.000Z"
       },
       {
-        "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-        "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T10:12:34.000Z"
+        "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+        "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T11:58:17.000Z"
       },
       {
-        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-        "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T09:37:40.000Z"
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T11:04:20.000Z"
       },
       {
-        "title": "Ugandan music legend Jose Chameleone dies aged 47",
-        "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T09:25:26.000Z"
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T10:52:23.000Z"
       },
       {
-        "title": "Chinese cuisine gains Unesco cultural heritage status",
-        "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T08:23:26.000Z"
+        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+        "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T10:41:17.000Z"
       }
     ]
   }
