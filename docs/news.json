@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-03T12:51:07.069Z",
+  "updated": "2026-12-04T08:16:03.880Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "이 대통령 \"내란 완전 종식…개헌 등 제도적 장치 마련\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203214813EgD",
-        "date": "2026-12-03T12:48:14.000Z"
+        "title": "[시티&로컬] 경기 남부 숙원 '광역철도' 국가철도망 반영 外",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204171016Bb0",
+        "date": "2026-12-04T08:10:17.000Z"
       },
       {
-        "title": "\"병역특례서 아시안게임 제외해야…예술요원 인정 대회도 축소\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203214633tRd",
-        "date": "2026-12-03T12:46:34.000Z"
+        "title": "창원 공장서 50대 작업자 추락사…노동부, 작업중지 명령",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204170924kR2",
+        "date": "2026-12-04T08:09:25.000Z"
       },
       {
-        "title": "[이시각헤드라인] 12월 3일 뉴스투나잇",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203214057oF4",
-        "date": "2026-12-03T12:40:58.000Z"
+        "title": "'스토킹·협박 혐의' 남경필 전 지사 아들 구속 송치",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204170837nOr",
+        "date": "2026-12-04T08:08:37.000Z"
       },
       {
-        "title": "'나토 3위 병력' 폴란드 \"유럽 최대 50만 확보 목표\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203213552OfE",
-        "date": "2026-12-03T12:35:54.000Z"
+        "title": "[차이나워치] G20 앞두고 북중 밀착…시진핑, 북미 대화 지렛대 확보",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204170749w1a",
+        "date": "2026-12-04T08:07:49.000Z"
       },
       {
-        "title": "[날씨] 내일 출근길 '반짝 추위'…낮부터 다시 기온 올라",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612032132574d0",
-        "date": "2026-12-03T12:32:58.000Z"
+        "title": "'원아 60여 차례 학대' 혐의…창원 모 어린이집 교사 송치",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204170714sjq",
+        "date": "2026-12-04T08:07:16.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "지자체별 희비 가른 제5차 국가철도망 구축계획 초안 '전격 공개'",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24071",
+          "date": "2026-12-04T11:41:24.000Z"
+        },
+        {
+          "title": "간이흙막이 검토, 토질기초만 인정?…현장 관행이 법령 앞섰나",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24070",
+          "date": "2026-12-04T10:43:09.000Z"
+        },
+        {
           "title": "“유동성 리스크 왜 외면하나” 선금 지급 비율 정상화 국민 청원 등장",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24067",
           "date": "2026-12-03T20:34:36.000Z"
@@ -83,16 +93,6 @@
           "title": "서울 노후 하수관로 정비 예산 415억원 확보",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24065",
           "date": "2026-12-03T16:36:59.000Z"
-        },
-        {
-          "title": "[신간]AI 시대! 엔지니어로 살아남기",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24064",
-          "date": "2026-12-03T15:53:33.000Z"
-        },
-        {
-          "title": "엔지니어링협회, AI·PMC 국제계약 공동 세미나 개최",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24062",
-          "date": "2026-12-03T09:58:29.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-03T12:24:39.000Z"
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T07:16:32.000Z"
       },
       {
-        "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-        "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-03T11:58:17.000Z"
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T07:12:22.000Z"
       },
       {
-        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-        "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-03T11:04:20.000Z"
+        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+        "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T05:10:30.000Z"
       },
       {
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
-        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-03T10:52:23.000Z"
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+        "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T04:38:48.000Z"
       },
       {
-        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-        "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-03T10:41:17.000Z"
+        "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+        "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T04:22:31.000Z"
       }
     ]
   }
