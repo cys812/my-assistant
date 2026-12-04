@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T08:16:03.880Z",
+  "updated": "2026-12-04T17:18:34.956Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[시티&로컬] 경기 남부 숙원 '광역철도' 국가철도망 반영 外",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204171016Bb0",
-        "date": "2026-12-04T08:10:17.000Z"
+        "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205011529ebE",
+        "date": "2026-12-04T16:15:31.000Z"
       },
       {
-        "title": "창원 공장서 50대 작업자 추락사…노동부, 작업중지 명령",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204170924kR2",
-        "date": "2026-12-04T08:09:25.000Z"
+        "title": "트럼프 \"G20에 15개국 추가 참석\"…푸틴 방문은 '무산'",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205011456BZY",
+        "date": "2026-12-04T16:14:57.000Z"
       },
       {
-        "title": "'스토킹·협박 혐의' 남경필 전 지사 아들 구속 송치",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204170837nOr",
-        "date": "2026-12-04T08:08:37.000Z"
+        "title": "러, 유럽 종전협상 참여 사실상 거부…'출처불명 녹취록' 문제시",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205004555IMK",
+        "date": "2026-12-04T15:45:56.000Z"
       },
       {
-        "title": "[차이나워치] G20 앞두고 북중 밀착…시진핑, 북미 대화 지렛대 확보",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261204170749w1a",
-        "date": "2026-12-04T08:07:49.000Z"
+        "title": "국정원 \"北 김주애 오빠 있다 해도 후계자 될 상황 아냐\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205004508gQq",
+        "date": "2026-12-04T15:45:11.000Z"
       },
       {
-        "title": "'원아 60여 차례 학대' 혐의…창원 모 어린이집 교사 송치",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204170714sjq",
-        "date": "2026-12-04T08:07:16.000Z"
+        "title": "충주산단 유수로에 거품 뜨고 물고기 폐사…긴급 방제",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612050044341Na",
+        "date": "2026-12-04T15:44:34.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "[인사]이가ACM건축사사무소",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24074",
+          "date": "2026-12-04T17:49:29.000Z"
+        },
+        {
           "title": "지자체별 희비 가른 제5차 국가철도망 구축계획 초안 '전격 공개'",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24071",
           "date": "2026-12-04T11:41:24.000Z"
@@ -88,11 +93,6 @@
           "title": "한국종합기술, 400MW급 해남 태양광발전사업 실시설계",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24066",
           "date": "2026-12-03T20:03:09.000Z"
-        },
-        {
-          "title": "서울 노후 하수관로 정비 예산 415억원 확보",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24065",
-          "date": "2026-12-03T16:36:59.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T07:16:32.000Z"
+        "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+        "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T16:52:39.000Z"
       },
       {
-        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T07:12:22.000Z"
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T16:09:39.000Z"
       },
       {
-        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-        "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T05:10:30.000Z"
+        "title": "How deadly riots in Indonesia's Papua region unfolded",
+        "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T16:00:32.000Z"
       },
       {
-        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-        "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T04:38:48.000Z"
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T15:41:38.000Z"
       },
       {
-        "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-        "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T04:22:31.000Z"
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T14:59:42.000Z"
       }
     ]
   }
