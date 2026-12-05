@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T17:18:34.956Z",
+  "updated": "2026-12-05T00:03:59.488Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "'북중회담' 묻자…트럼프 \"우린 만날 것이다\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205011529ebE",
-        "date": "2026-12-04T16:15:31.000Z"
+        "title": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205085932aCB",
+        "date": "2026-12-04T23:59:33.000Z"
       },
       {
-        "title": "트럼프 \"G20에 15개국 추가 참석\"…푸틴 방문은 '무산'",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205011456BZY",
-        "date": "2026-12-04T16:14:57.000Z"
+        "title": "美중간선거 '검은돈' 난무…\"3주 전부터 거액 기부 급증\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR2026120508511960r",
+        "date": "2026-12-04T23:51:20.000Z"
       },
       {
-        "title": "러, 유럽 종전협상 참여 사실상 거부…'출처불명 녹취록' 문제시",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205004555IMK",
-        "date": "2026-12-04T15:45:56.000Z"
+        "title": "걸그룹 러블리즈 출신 진, 비연예인과 결혼 발표",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205084615cvA",
+        "date": "2026-12-04T23:46:16.000Z"
       },
       {
-        "title": "국정원 \"北 김주애 오빠 있다 해도 후계자 될 상황 아냐\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205004508gQq",
-        "date": "2026-12-04T15:45:11.000Z"
+        "title": "아이언맨인 줄 알았는데 빌런?…'어벤져스: 둠스데이' 20분 분량 예고편 공개",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205084303TuZ",
+        "date": "2026-12-04T23:43:03.000Z"
       },
       {
-        "title": "충주산단 유수로에 거품 뜨고 물고기 폐사…긴급 방제",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612050044341Na",
-        "date": "2026-12-04T15:44:34.000Z"
+        "title": "주말 강하고 많은 비…다음 주까지 '겨울 장마' [토요와이드]",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205084256M5p",
+        "date": "2026-12-04T23:42:56.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-        "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T16:52:39.000Z"
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T22:26:29.000Z"
+      },
+      {
+        "title": "Trump posthumously pardons jazz legend Billie Holiday",
+        "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T21:55:57.000Z"
+      },
+      {
+        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T21:32:30.000Z"
+      },
+      {
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-04T21:14:42.000Z"
       },
       {
         "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T16:09:39.000Z"
-      },
-      {
-        "title": "How deadly riots in Indonesia's Papua region unfolded",
-        "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T16:00:32.000Z"
-      },
-      {
-        "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T15:41:38.000Z"
-      },
-      {
-        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-04T14:59:42.000Z"
+        "date": "2026-12-04T21:13:36.000Z"
       }
     ]
   }
