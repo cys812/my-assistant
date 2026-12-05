@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-05T16:30:23.344Z",
+  "updated": "2026-12-05T22:46:23.479Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612060051234Vh",
-        "date": "2026-12-05T15:51:24.000Z"
+        "title": "北노동신문 \"김정은 방중으로 북중관계 새로운 전략적 단계로\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206074211Bxt",
+        "date": "2026-12-05T22:42:12.000Z"
       },
       {
-        "title": "\"우리 아이 이름도 털렸다\" 웅진씽크빅, 해킹으로 개인정보 유출",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206004737XQd",
-        "date": "2026-12-05T15:47:39.000Z"
+        "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206073604fDE",
+        "date": "2026-12-05T22:36:05.000Z"
       },
       {
-        "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206004240l9U",
-        "date": "2026-12-05T15:42:41.000Z"
+        "title": "이재성, 교체 투입 4분 만에 결승 골…마인츠 2연승 견인",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206072922W6H",
+        "date": "2026-12-05T22:29:23.000Z"
       },
       {
-        "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206003932nMY",
-        "date": "2026-12-05T15:39:35.000Z"
+        "title": "아이들 배움터에 흉기 든 외부인…구멍 뚫린 학교 안전 '뒷북 대책'",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204171245K3V",
+        "date": "2026-12-05T21:02:03.000Z"
       },
       {
-        "title": "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206003738BMq",
-        "date": "2026-12-05T15:37:40.000Z"
+        "title": "타임스퀘어에 띄운 깜짝 편지…\"아빠 은퇴 축하해요\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204172819sDV",
+        "date": "2026-12-05T21:01:03.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-        "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T15:55:50.000Z"
-      },
-      {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T15:39:33.000Z"
+        "date": "2026-12-05T22:02:07.000Z"
       },
       {
-        "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-        "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T15:11:37.000Z"
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-05T21:48:29.000Z"
+      },
+      {
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-05T20:46:13.000Z"
+      },
+      {
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-05T20:16:36.000Z"
       },
       {
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T12:28:39.000Z"
-      },
-      {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T10:59:40.000Z"
+        "date": "2026-12-05T19:04:15.000Z"
       }
     ]
   }
