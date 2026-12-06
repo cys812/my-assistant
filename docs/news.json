@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-06T03:45:45.565Z",
+  "updated": "2026-12-06T13:05:48.323Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "中 터널 화재로 26명 사망…타이어 발화에 버스기사·안내원 먼저 탈출",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206122324zUL",
-        "date": "2026-12-06T03:23:25.000Z"
+        "title": "철거업체가 버린 세제에…충주 산단유수지 물고기 1만 마리 폐사",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612062158208FZ",
+        "date": "2026-12-06T12:58:21.000Z"
       },
       {
-        "title": "리센느 빵 이어 집밥까지…'원이 도시락' 한 달 새 100만 개 대박",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206114512RzY",
-        "date": "2026-12-06T02:45:15.000Z"
+        "title": "이 대통령, 청와대 관저 입주…1,672일만에 완전 복귀",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206201702aGR",
+        "date": "2026-12-06T11:17:03.000Z"
       },
       {
-        "title": "웅진씽크빅, 해킹으로 개인정보 212건 유출",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612061138572jP",
-        "date": "2026-12-06T02:38:59.000Z"
+        "title": "의리 지킨 원태인…투수 역대 최고 4년 195억",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206201409PzI",
+        "date": "2026-12-06T11:14:11.000Z"
       },
       {
-        "title": "'토마토 바이러스' 확산 전국 비상...감염 경로 미궁",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206113829xXr",
-        "date": "2026-12-06T02:38:29.000Z"
+        "title": "[날씨] 당분간 전국 긴 겨울비…주 중반 강원 산지 많은 눈",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206201256Kkl",
+        "date": "2026-12-06T11:12:57.000Z"
       },
       {
-        "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612061134011RZ",
-        "date": "2026-12-06T02:34:02.000Z"
+        "title": "'흉기 피습' 세종 중학교 수업재개…\"안전 강화\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206201207Nul",
+        "date": "2026-12-06T11:12:08.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-06T12:17:02.000Z"
+      },
+      {
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-06T12:09:52.000Z"
+      },
+      {
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-06T10:51:18.000Z"
+      },
+      {
+        "title": "'Cutting contact with my family was devastating, but I found peace'",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-06T08:58:29.000Z"
+      },
+      {
         "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-06T03:21:21.000Z"
-      },
-      {
-        "title": "Watch: What we know about attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T22:59:01.000Z"
-      },
-      {
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T21:48:29.000Z"
-      },
-      {
-        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-        "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T20:46:13.000Z"
-      },
-      {
-        "title": "Greece tax site temporarily taken offline over cyber-attack",
-        "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T20:16:36.000Z"
       }
     ]
   }
