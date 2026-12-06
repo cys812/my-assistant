@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-05T22:46:23.479Z",
+  "updated": "2026-12-06T03:45:45.565Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "北노동신문 \"김정은 방중으로 북중관계 새로운 전략적 단계로\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206074211Bxt",
-        "date": "2026-12-05T22:42:12.000Z"
+        "title": "中 터널 화재로 26명 사망…타이어 발화에 버스기사·안내원 먼저 탈출",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206122324zUL",
+        "date": "2026-12-06T03:23:25.000Z"
       },
       {
-        "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206073604fDE",
-        "date": "2026-12-05T22:36:05.000Z"
+        "title": "리센느 빵 이어 집밥까지…'원이 도시락' 한 달 새 100만 개 대박",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206114512RzY",
+        "date": "2026-12-06T02:45:15.000Z"
       },
       {
-        "title": "이재성, 교체 투입 4분 만에 결승 골…마인츠 2연승 견인",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206072922W6H",
-        "date": "2026-12-05T22:29:23.000Z"
+        "title": "웅진씽크빅, 해킹으로 개인정보 212건 유출",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612061138572jP",
+        "date": "2026-12-06T02:38:59.000Z"
       },
       {
-        "title": "아이들 배움터에 흉기 든 외부인…구멍 뚫린 학교 안전 '뒷북 대책'",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204171245K3V",
-        "date": "2026-12-05T21:02:03.000Z"
+        "title": "'토마토 바이러스' 확산 전국 비상...감염 경로 미궁",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261206113829xXr",
+        "date": "2026-12-06T02:38:29.000Z"
       },
       {
-        "title": "타임스퀘어에 띄운 깜짝 편지…\"아빠 은퇴 축하해요\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261204172819sDV",
-        "date": "2026-12-05T21:01:03.000Z"
+        "title": "정청래 \"무기력 빠진 민주당 개혁 깃발 들겠다\"…김민석 체제 비판",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612061134011RZ",
+        "date": "2026-12-06T02:34:02.000Z"
       }
     ]
   },
@@ -104,7 +104,12 @@
       {
         "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T22:02:07.000Z"
+        "date": "2026-12-06T03:21:21.000Z"
+      },
+      {
+        "title": "Watch: What we know about attack on Pakistan mine",
+        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-05T22:59:01.000Z"
       },
       {
         "title": "US military executes Fort Hood attacker by firing squad",
@@ -112,7 +117,7 @@
         "date": "2026-12-05T21:48:29.000Z"
       },
       {
-        "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
         "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-05T20:46:13.000Z"
       },
@@ -120,11 +125,6 @@
         "title": "Greece tax site temporarily taken offline over cyber-attack",
         "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-05T20:16:36.000Z"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-05T19:04:15.000Z"
       }
     ]
   }
