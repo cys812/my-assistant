@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-07T02:47:25.803Z",
+  "updated": "2026-12-07T12:57:01.863Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "靑 \"2주간 범정부 차원의 국민안전활동 집중 전개\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612071146101Ru",
-        "date": "2026-12-07T02:46:12.000Z"
+        "title": "김혜경 여사, '여전히 찬란하게' 시사회 참석…\"고마움·미안함 함께 밀려와\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261207215542NBw",
+        "date": "2026-12-07T12:55:42.000Z"
       },
       {
-        "title": "수확철 제주 덮친 '겨울 우박'…감귤 농가 날벼락",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207114545b72",
-        "date": "2026-12-07T02:45:48.000Z"
+        "title": "농작물 피해 신고 6천ha 육박…긴급 지원",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207214622Uo8",
+        "date": "2026-12-07T12:46:24.000Z"
       },
       {
-        "title": "[이시각헤드라인] 12월 7일 뉴스센터",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207114200Uh5",
-        "date": "2026-12-07T02:42:02.000Z"
+        "title": "[라이브투데이2부] 12월7일 다시보기",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207212600vbx",
+        "date": "2026-12-07T12:45:05.000Z"
       },
       {
-        "title": "한경연 \"내년 한국 경제 3.9% 성장…반도체 빼면 1.6%\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261207113916zzy",
-        "date": "2026-12-07T02:39:17.000Z"
+        "title": "테슬라·스페이스X 합병 협상 종료…\"기업가치 평가 이견\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261207214247oIG",
+        "date": "2026-12-07T12:42:47.000Z"
       },
       {
-        "title": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261207113519zbI",
-        "date": "2026-12-07T02:35:19.000Z"
+        "title": "[이시각헤드라인] 12월 7일 뉴스투나잇",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207214143PzM",
+        "date": "2026-12-07T12:41:43.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "중대사고 조사 권한, 국토부 장관 손 떠나 국무조정실로",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24087",
+          "date": "2026-12-07T17:57:37.000Z"
+        },
+        {
+          "title": "[마닐라 특집②]도화엔지니어링 “라구나 링로드, 제2의 페루 위한 교두보”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24086",
+          "date": "2026-12-07T14:48:26.000Z"
+        },
+        {
           "title": "시공설계 부실인데 “설계자 처벌 강화해야한다”는 사조위",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24081",
           "date": "2026-12-07T10:51:19.000Z"
@@ -83,16 +93,6 @@
           "title": "12월 2주 엔지니어링 주간 입낙찰 동향",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24078",
           "date": "2026-12-07T10:03:37.000Z"
-        },
-        {
-          "title": "[인사]이가ACM건축사사무소",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24074",
-          "date": "2026-12-04T17:49:29.000Z"
-        },
-        {
-          "title": "지자체별 희비 가른 제5차 국가철도망 구축계획 초안 '전격 공개'",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24071",
-          "date": "2026-12-04T11:41:24.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Eisenkot says he's ready to form Israeli government",
-        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T01:32:32.000Z"
+        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-07T12:48:42.000Z"
       },
       {
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T00:45:21.000Z"
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-07T12:37:34.000Z"
       },
       {
-        "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-        "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T00:05:38.000Z"
+        "title": "New 23-hour-a-day Wall Street trading kicks off",
+        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-07T11:56:44.000Z"
       },
       {
-        "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-        "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-06T22:51:59.000Z"
+        "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+        "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-07T11:52:50.000Z"
       },
       {
-        "title": "Watch: Destruction as tornadoes hit southern US states",
-        "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-06T21:27:27.000Z"
+        "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+        "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-07T11:52:38.000Z"
       }
     ]
   }
