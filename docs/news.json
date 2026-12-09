@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-08T14:06:09.346Z",
+  "updated": "2026-12-09T00:38:33.782Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[투나잇이슈] 한준호 의혹 일파만파…野, '공격수' 주진우 행안위로",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261208225528wuo",
-        "date": "2026-12-08T13:55:31.000Z"
+        "title": "\"평생 후회하길\" 울먹 퇴임 주총리…독일 주정부 극우 집권 후폭풍",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209092402Oj9",
+        "date": "2026-12-09T00:24:02.000Z"
       },
       {
-        "title": "이 대통령 \"연기금 모태펀드 참여 유인책\"…정파선동엔 선긋기",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261208225409tTv",
-        "date": "2026-12-08T13:54:11.000Z"
+        "title": "ADB, 올해 한국 경제성장률 0.6%p 올려 3.8%로 전망…내년 전망치 3.2%",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209092337Kr0",
+        "date": "2026-12-09T00:23:38.000Z"
       },
       {
-        "title": "[날씨] 전국 겨울비 계속…강원 산지 폭설 예보",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612082248040yh",
-        "date": "2026-12-08T13:48:04.000Z"
+        "title": "이형일 \"美 통상 불확실성 상존…한국산 신뢰 지키겠다\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209092241dwJ",
+        "date": "2026-12-09T00:22:44.000Z"
       },
       {
-        "title": "부모 차 몰고 인천에서 수원까지…'간 큰 초등생' 가정법원 송치 예정",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261208224653fll",
-        "date": "2026-12-08T13:46:54.000Z"
+        "title": "'대전 강도살인' 지성오, 한때 유튜브 구독자 10만 명?…과거 영상 보니",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209091609U4b",
+        "date": "2026-12-09T00:16:09.000Z"
       },
       {
-        "title": "[뉴스워치] 12월8일 다시보기",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261208221110rKA",
-        "date": "2026-12-08T13:40:07.000Z"
+        "title": "이형일 \"내년 3월까지 유가보조금 연장…민생 부담 완화\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209091605YeR",
+        "date": "2026-12-09T00:16:06.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T23:10:52.000Z"
+      },
+      {
         "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
         "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T13:55:00.000Z"
+        "date": "2026-12-08T19:31:06.000Z"
       },
       {
-        "title": "Far right takes power in German state for first time since World War Two",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T13:44:12.000Z"
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T19:15:56.000Z"
       },
       {
-        "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-        "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T12:34:08.000Z"
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T18:58:15.000Z"
       },
       {
-        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T12:18:11.000Z"
-      },
-      {
-        "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-        "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T11:35:44.000Z"
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T17:47:05.000Z"
       }
     ]
   }
