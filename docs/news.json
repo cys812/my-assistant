@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-10T03:30:16.096Z",
+  "updated": "2026-12-10T18:47:12.050Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[현장연결] 진종오 \"태권도 3단 맞나? 도장 이름은?\"…한준호 \"과장했다\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210122313Mt9",
-        "date": "2026-12-10T03:23:14.000Z"
+        "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211024145QpT",
+        "date": "2026-12-10T17:41:46.000Z"
       },
       {
-        "title": "[뉴스특보] 한준호 인사청문회…의혹‧논란 해소될까?",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210122304gMt",
-        "date": "2026-12-10T03:23:05.000Z"
+        "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211013617vJp",
+        "date": "2026-12-10T16:36:19.000Z"
       },
       {
-        "title": "[현장연결] 한준호 \"순경 다음 경위\"…주호영 \"경찰관 계급도 모르면서 무슨 전문성\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210121836M3a",
-        "date": "2026-12-10T03:18:37.000Z"
+        "title": "美타임 '올해의 인물'에 앤트로픽 CEO 다리오 아모데이",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211011927egR",
+        "date": "2026-12-10T16:19:28.000Z"
       },
       {
-        "title": "[현장연결] 한준호 \"모든 부분 송구\"…채현일 \"행안장관 자격 충분\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210121736uUC",
-        "date": "2026-12-10T03:17:37.000Z"
+        "title": "한준호, 골수 기증 진위 논란에 \"성분 헌혈로 확인…죄송\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211001432A8e",
+        "date": "2026-12-10T15:14:33.000Z"
       },
       {
-        "title": "[속보] 국회 본회의 오후 4시 개최…曺탄핵안 표결",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261210121634oGK",
-        "date": "2026-12-10T03:16:36.000Z"
+        "title": "與, '탄핵 사유 반박' 조희대에 \"변명 아닌 반성문 내놔야\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211000309PYU",
+        "date": "2026-12-10T15:03:10.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "“못 돌려 받는다” ODA 발주처 대신 부가세 선납하는 엔지니어링사",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24115",
+          "date": "2026-12-10T18:47:46.000Z"
+        },
+        {
+          "title": "무영CM, 육군 제7기동군단에 방위성금 기탁",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24114",
+          "date": "2026-12-10T14:11:56.000Z"
+        },
+        {
           "title": "기술사 독점권 “저대가 해법”↔“기득권 몸값 부풀리기”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24109",
           "date": "2026-12-10T11:39:09.000Z"
@@ -83,16 +93,6 @@
           "title": "광주 군공항 이전 절차 속도내기 위해 순서 바뀌나",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24105",
           "date": "2026-12-09T16:09:28.000Z"
-        },
-        {
-          "title": "기업형첨단도시 조성 위한 법적 근거 준비 중",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24104",
-          "date": "2026-12-09T15:48:47.000Z"
-        },
-        {
-          "title": "“점심시간 끝났습니다 자리로 복귀하세요” AI도 모르는 엔지니어링사 이색 문화",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24103",
-          "date": "2026-12-09T14:54:14.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T03:04:24.000Z"
+        "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-10T17:31:39.000Z"
       },
       {
-        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-        "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-09T21:41:34.000Z"
+        "title": "How much crime is there on the New York City subway?",
+        "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-10T16:46:44.000Z"
       },
       {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-09T21:02:37.000Z"
+        "title": "What can Germany's far-right AfD do with its new power in east?",
+        "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-10T16:12:12.000Z"
       },
       {
-        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-        "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-09T19:29:10.000Z"
+        "title": "ChatGPT spots man is having stroke in chat about tech support",
+        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-10T16:09:02.000Z"
       },
       {
-        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-        "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-09T19:25:51.000Z"
+        "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+        "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-10T15:21:37.000Z"
       }
     ]
   }
