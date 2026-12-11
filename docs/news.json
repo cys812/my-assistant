@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-10T18:47:12.050Z",
+  "updated": "2026-12-11T09:38:15.683Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211024145QpT",
-        "date": "2026-12-10T17:41:46.000Z"
+        "title": "범여권도 \"한준호 사퇴\"…민주, 엄호 속 여론 주시",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211183656OUX",
+        "date": "2026-12-11T09:36:59.000Z"
       },
       {
-        "title": "'이란戰 예산 갈등' 美의회, 셧다운 방지용 임시예산 처리 선회",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211013617vJp",
-        "date": "2026-12-10T16:36:19.000Z"
+        "title": "'스쿨존 위반' 여당도 질타…전별금 논란엔 \"초선이라 뭘 알겠습니까\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211183606wZB",
+        "date": "2026-12-11T09:36:07.000Z"
       },
       {
-        "title": "美타임 '올해의 인물'에 앤트로픽 CEO 다리오 아모데이",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211011927egR",
-        "date": "2026-12-10T16:19:28.000Z"
+        "title": "강금실 \"비핵화 포기 못 해…한미 정보협력 강화해야\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211183309zar",
+        "date": "2026-12-11T09:33:10.000Z"
       },
       {
-        "title": "한준호, 골수 기증 진위 논란에 \"성분 헌혈로 확인…죄송\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211001432A8e",
-        "date": "2026-12-10T15:14:33.000Z"
+        "title": "인사 논란에 대법원장 탄핵 정국까지…고심 깊어진 이 대통령",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612111832249Gq",
+        "date": "2026-12-11T09:32:25.000Z"
       },
       {
-        "title": "與, '탄핵 사유 반박' 조희대에 \"변명 아닌 반성문 내놔야\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211000309PYU",
-        "date": "2026-12-10T15:03:10.000Z"
+        "title": "헌재 \"14일 재판관 회의…조희대 서류 수령\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261211183135lBf",
+        "date": "2026-12-11T09:31:36.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "유신, 부산신항-김해 고속도로 등 2건 CM 기술평가 우위",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24126",
+          "date": "2026-12-11T14:51:49.000Z"
+        },
+        {
+          "title": "'예타 통과' 진주-사천 국도 우회도로, 실시설계 착수",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24125",
+          "date": "2026-12-11T14:35:40.000Z"
+        },
+        {
+          "title": "석문산단 인입철도, 내년 상반기 발주…턴키 전망",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24123",
+          "date": "2026-12-11T09:58:51.000Z"
+        },
+        {
+          "title": "대광위, 9호선 4단계 연장사업 공정률 45%",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24122",
+          "date": "2026-12-11T09:56:35.000Z"
+        },
+        {
           "title": "“못 돌려 받는다” ODA 발주처 대신 부가세 선납하는 엔지니어링사",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24115",
           "date": "2026-12-10T18:47:46.000Z"
-        },
-        {
-          "title": "무영CM, 육군 제7기동군단에 방위성금 기탁",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24114",
-          "date": "2026-12-10T14:11:56.000Z"
-        },
-        {
-          "title": "기술사 독점권 “저대가 해법”↔“기득권 몸값 부풀리기”",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24109",
-          "date": "2026-12-10T11:39:09.000Z"
-        },
-        {
-          "title": "“기준대가 19%에 설계 낙찰”…ENG업계, 저가 발주에 속앓이",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24108",
-          "date": "2026-12-10T10:50:14.000Z"
-        },
-        {
-          "title": "광주 군공항 이전 절차 속도내기 위해 순서 바뀌나",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24105",
-          "date": "2026-12-09T16:09:28.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-        "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T17:31:39.000Z"
+        "title": "Watch: The woman erasing 250 tattoos from her body",
+        "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-11T08:58:59.000Z"
       },
       {
-        "title": "How much crime is there on the New York City subway?",
-        "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T16:46:44.000Z"
+        "title": "Eritreans flee to the mountains as military call-up intensifies",
+        "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-11T08:02:42.000Z"
       },
       {
-        "title": "What can Germany's far-right AfD do with its new power in east?",
-        "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T16:12:12.000Z"
+        "title": "Cubans' mental health at breaking point as US blockade bites",
+        "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-11T06:03:06.000Z"
       },
       {
-        "title": "ChatGPT spots man is having stroke in chat about tech support",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T16:09:02.000Z"
+        "title": "Africa's $10bn startup boom in question as firms close shop",
+        "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-11T04:57:17.000Z"
       },
       {
-        "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-        "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-10T15:21:37.000Z"
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-11T04:44:15.000Z"
       }
     ]
   }
