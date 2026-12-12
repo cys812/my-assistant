@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-12T03:07:15.416Z",
+  "updated": "2026-12-12T17:58:58.733Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "트럼프 \"푸틴과 일시휴전 합의\"…이행 여부는 미지수",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261212120611QTz",
-        "date": "2026-12-12T03:06:14.000Z"
+        "title": "이소희-백하나 조, 일본에 1-2패…왕중왕전 3연패 무산",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261213004439Msz",
+        "date": "2026-12-12T15:44:40.000Z"
       },
       {
-        "title": "美무역대표 \"韓, 중국산 부품 세탁…美에 해끼쳐\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261212120332vTi",
-        "date": "2026-12-12T03:03:34.000Z"
+        "title": "80대 모친 때려 살해…'인면수심' 50대 아들 체포",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212231905i1p",
+        "date": "2026-12-12T14:19:07.000Z"
       },
       {
-        "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612121201298NX",
-        "date": "2026-12-12T03:01:30.000Z"
+        "title": "파타야 콘도서 2주 지난 한국인 여성 시신…20대 한국인 남성 체포",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212230747rRe",
+        "date": "2026-12-12T14:07:48.000Z"
       },
       {
-        "title": "野 \"무능 확인 인사청문회\"…與 \"흠 없다던 후보까지 볼모\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212115101rUC",
-        "date": "2026-12-12T02:51:02.000Z"
+        "title": "택시 잡다가 직장동료 차도로 밀어 살해…50대 긴급체포",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212230534rDA",
+        "date": "2026-12-12T14:05:36.000Z"
       },
       {
-        "title": "셔틀콕 1위 서승재·김원호 '왕중왕전' 결승행…2연패까지 단 1승",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212114037vQf",
-        "date": "2026-12-12T02:40:38.000Z"
+        "title": "'교사 만나겠다'…둔기 들고 고교 무단침입한 졸업생 체포",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261212220246YYL",
+        "date": "2026-12-12T13:02:47.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Belgium's prime minister resigns after failed budget negotiations",
+        "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-12T17:15:24.000Z"
+      },
+      {
+        "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-12T16:46:40.000Z"
+      },
+      {
         "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
         "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-12T01:25:30.000Z"
+        "date": "2026-12-12T14:21:38.000Z"
       },
       {
-        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-11T22:21:56.000Z"
+        "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+        "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-12T13:56:31.000Z"
       },
       {
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-11T22:08:16.000Z"
-      },
-      {
-        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-11T20:56:01.000Z"
-      },
-      {
-        "title": "Eritreans flee to the mountains as military call-up intensifies",
-        "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-11T18:56:18.000Z"
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-12T12:44:39.000Z"
       }
     ]
   }
