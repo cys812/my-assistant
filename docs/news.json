@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-13T23:01:44.749Z",
+  "updated": "2026-12-14T10:35:52.411Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "\"불이익 주지 않도록\"…유담 채용 부정청탁 확인",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214074248IIh",
-        "date": "2026-12-13T22:42:49.000Z"
+        "title": "[이슈5] '단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론 外",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214193058TYt",
+        "date": "2026-12-14T10:30:59.000Z"
       },
       {
-        "title": "[현장영상] 이 대통령 美 마이애미 도착…G20 정상회의 참석",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214073617D9R",
-        "date": "2026-12-13T22:36:18.000Z"
+        "title": "방학역 사다리차 전도…열차 중단·인근 아파트 정전",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612141929573lF",
+        "date": "2026-12-14T10:29:58.000Z"
       },
       {
-        "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214072724Rpo",
-        "date": "2026-12-13T22:27:26.000Z"
+        "title": "中간쑤성 5.8 지진에 최소 62명 사망…강설 속 구조작업",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214192617S7d",
+        "date": "2026-12-14T10:26:18.000Z"
       },
       {
-        "title": "가능한 사랑, 보스턴비평가협회 '최우수 비영어영화상'…美 11번째 트로피",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214072455XV0",
-        "date": "2026-12-13T22:24:56.000Z"
+        "title": "中간쑤성 지진 사망자 급증…시진핑 \"전력 구조\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214192249hEN",
+        "date": "2026-12-14T10:22:50.000Z"
       },
       {
-        "title": "강원산간 또 대설특보…30㎝ '습설' 주의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214072037J3j",
-        "date": "2026-12-13T22:20:38.000Z"
+        "title": "공공 연계 품은 '모두의 AI'…경쟁력 주목",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214192230f0r",
+        "date": "2026-12-14T10:22:31.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC 계약",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24145",
+          "date": "2026-12-14T17:12:39.000Z"
+        },
+        {
+          "title": "서울시, 1,000억원 이상 토목사업 총사업비 관리제 도입",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24144",
+          "date": "2026-12-14T14:13:06.000Z"
+        },
+        {
+          "title": "가덕도신공항-국토안전관리원, 설계 품질·전문화 지원",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24142",
+          "date": "2026-12-14T11:52:56.000Z"
+        },
+        {
+          "title": "12월 3주 엔지니어링 주간 입낙찰 동향",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24141",
+          "date": "2026-12-14T11:21:47.000Z"
+        },
+        {
           "title": "유신, 부산신항-김해 고속도로 등 2건 CM 기술평가 우위",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24126",
           "date": "2026-12-11T14:51:49.000Z"
-        },
-        {
-          "title": "'예타 통과' 진주-사천 국도 우회도로, 실시설계 착수",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24125",
-          "date": "2026-12-11T14:35:40.000Z"
-        },
-        {
-          "title": "석문산단 인입철도, 내년 상반기 발주…턴키 전망",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24123",
-          "date": "2026-12-11T09:58:51.000Z"
-        },
-        {
-          "title": "대광위, 9호선 4단계 연장사업 공정률 45%",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24122",
-          "date": "2026-12-11T09:56:35.000Z"
-        },
-        {
-          "title": "“못 돌려 받는다” ODA 발주처 대신 부가세 선납하는 엔지니어링사",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24115",
-          "date": "2026-12-10T18:47:46.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-13T20:59:41.000Z"
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-14T10:30:41.000Z"
       },
       {
-        "title": "Journey drummer Deen Castronovo dies aged 62",
-        "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-13T20:10:42.000Z"
+        "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+        "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-14T10:00:36.000Z"
       },
       {
-        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-        "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-13T19:22:18.000Z"
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-14T09:43:56.000Z"
       },
       {
-        "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-        "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-13T19:02:42.000Z"
+        "title": "Scores killed as earthquake strikes mountainous Chinese region",
+        "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-14T09:19:52.000Z"
       },
       {
-        "title": "TV actor Lee Majors dies aged 87",
-        "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-13T16:43:12.000Z"
+        "title": "Burnham says he will call out Putin if he joins G20 via video",
+        "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-14T09:15:49.000Z"
       }
     ]
   }
