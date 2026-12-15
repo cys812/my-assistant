@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-14T10:35:52.411Z",
+  "updated": "2026-12-15T07:54:35.468Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[이슈5] '단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론 外",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214193058TYt",
-        "date": "2026-12-14T10:30:59.000Z"
+        "title": "[속보] 법무부, '대북송금 수사' 박상용 검사 면직 처분",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215165307cGl",
+        "date": "2026-12-15T07:53:09.000Z"
       },
       {
-        "title": "방학역 사다리차 전도…열차 중단·인근 아파트 정전",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612141929573lF",
-        "date": "2026-12-14T10:29:58.000Z"
+        "title": "與 조희대 탄핵 소통위 출범…野 서울 거리 투쟁",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612151652394Sh",
+        "date": "2026-12-15T07:52:42.000Z"
       },
       {
-        "title": "中간쑤성 5.8 지진에 최소 62명 사망…강설 속 구조작업",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214192617S7d",
-        "date": "2026-12-14T10:26:18.000Z"
+        "title": "종부세 줄이려 친인척에게 아파트 명의신탁 꼼수…법인대표 등 적발",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215165230DJw",
+        "date": "2026-12-15T07:52:33.000Z"
       },
       {
-        "title": "中간쑤성 지진 사망자 급증…시진핑 \"전력 구조\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214192249hEN",
-        "date": "2026-12-14T10:22:50.000Z"
+        "title": "미국, '암살자' 리퍼 드론 생산 재개…이란전 손실 만회",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215165129u0q",
+        "date": "2026-12-15T07:51:30.000Z"
       },
       {
-        "title": "공공 연계 품은 '모두의 AI'…경쟁력 주목",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214192230f0r",
-        "date": "2026-12-14T10:22:31.000Z"
+        "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215165055fyG",
+        "date": "2026-12-15T07:50:56.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "호남 반도체 국가산단, 예타 면제 추진",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24152",
+          "date": "2026-12-15T16:02:24.000Z"
+        },
+        {
+          "title": "수색-광명 고속철도, 4개 공구 발주 임박…철도 강자 ‘출사표’",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24150",
+          "date": "2026-12-15T13:17:55.000Z"
+        },
+        {
+          "title": "대한토목학회, 제60대 회장으로 공정식 고려대 교수 선출",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24149",
+          "date": "2026-12-15T09:28:25.000Z"
+        },
+        {
+          "title": "“조경인재 발굴” 한국종합기술, 대학생 조경 아이디어 경진대회",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24147",
+          "date": "2026-12-15T09:14:21.000Z"
+        },
+        {
           "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC 계약",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24145",
           "date": "2026-12-14T17:12:39.000Z"
-        },
-        {
-          "title": "서울시, 1,000억원 이상 토목사업 총사업비 관리제 도입",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24144",
-          "date": "2026-12-14T14:13:06.000Z"
-        },
-        {
-          "title": "가덕도신공항-국토안전관리원, 설계 품질·전문화 지원",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24142",
-          "date": "2026-12-14T11:52:56.000Z"
-        },
-        {
-          "title": "12월 3주 엔지니어링 주간 입낙찰 동향",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24141",
-          "date": "2026-12-14T11:21:47.000Z"
-        },
-        {
-          "title": "유신, 부산신항-김해 고속도로 등 2건 CM 기술평가 우위",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24126",
-          "date": "2026-12-11T14:51:49.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-14T10:30:41.000Z"
+        "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+        "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T07:53:08.000Z"
       },
       {
-        "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-        "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-14T10:00:36.000Z"
+        "title": "'Some of them I do not like', Trump on G20 leaders",
+        "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T07:42:28.000Z"
       },
       {
-        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-14T09:43:56.000Z"
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T04:15:13.000Z"
       },
       {
-        "title": "Scores killed as earthquake strikes mountainous Chinese region",
-        "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-14T09:19:52.000Z"
+        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+        "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T04:14:31.000Z"
       },
       {
-        "title": "Burnham says he will call out Putin if he joins G20 via video",
-        "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-14T09:15:49.000Z"
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T04:05:57.000Z"
       }
     ]
   }
