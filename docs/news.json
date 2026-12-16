@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-16T03:35:53.553Z",
+  "updated": "2026-12-16T14:47:28.492Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "인도네시아 연말연시 트럭 운행 제한 강화…현지 기업 부담 커져",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216114825VfV",
-        "date": "2026-12-16T02:48:25.000Z"
+        "title": "[오늘의영상] 공중에 솟은 공 잡아서 골대에…화끈한 '앨리웁 덩크'",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233637XJR",
+        "date": "2026-12-16T14:36:39.000Z"
       },
       {
-        "title": "\"금고 텅 빌 때까지\"…아마존 창업자 전 부인, 1조원대 또 기부",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216114404Iso",
-        "date": "2026-12-16T02:44:07.000Z"
+        "title": "메시는 '느낌표'·손흥민은 '물음표'…엇갈린 MLS 시즌",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233554koh",
+        "date": "2026-12-16T14:35:54.000Z"
       },
       {
-        "title": "이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612161142383Ja",
-        "date": "2026-12-16T02:42:40.000Z"
+        "title": "모레노 축구대표팀 감독 입국…18일 취임 기자회견",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233509f8z",
+        "date": "2026-12-16T14:35:09.000Z"
       },
       {
-        "title": "의붓딸·신도 성추행 유사 종교단체 교주…항소심서 징역 7년",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216114209BhO",
-        "date": "2026-12-16T02:42:10.000Z"
+        "title": "오심 줄었다는데…흔들리는 판정 신뢰, 해법은?",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233348OTJ",
+        "date": "2026-12-16T14:33:50.000Z"
       },
       {
-        "title": "한미 정상회담 19일 개최…안보·한반도 현안 논의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216114128a5l",
-        "date": "2026-12-16T02:41:30.000Z"
+        "title": "'28득점 부키리치' 정관장, 흥국생명 완파",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233158EP9",
+        "date": "2026-12-16T14:31:59.000Z"
       }
     ]
   },
@@ -70,6 +70,21 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "“엔지니어링산업, 2027년 저점 통과 후 확장 국면”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24161",
+          "date": "2026-12-16T17:20:21.000Z"
+        },
+        {
+          "title": "설계자 넘어 사업 총괄자로…메가프로젝트가 주문한 통합 엔지니어링",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24160",
+          "date": "2026-12-16T16:38:59.000Z"
+        },
+        {
+          "title": "AI 면접관 등장한 ENG업계, 활용법은 동상이몽",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24159",
+          "date": "2026-12-16T16:04:36.000Z"
+        },
+        {
           "title": "한명식 협회장 “통합 엔지니어링이 산업 발전 방향”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24158",
           "date": "2026-12-16T09:40:05.000Z"
@@ -78,21 +93,6 @@
           "title": "기후에너지환경부, 내년도 물 활용 시설 예산 '시나브로' 증액",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24156",
           "date": "2026-12-15T17:50:28.000Z"
-        },
-        {
-          "title": "[인사]건화",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24155",
-          "date": "2026-12-15T17:38:42.000Z"
-        },
-        {
-          "title": "데이터센터 건설 “사양 변경 고려해 기본설계 짜야”",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24154",
-          "date": "2026-12-15T17:17:53.000Z"
-        },
-        {
-          "title": "호남 반도체 국가산단, 예타 면제 추진",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24152",
-          "date": "2026-12-15T16:02:24.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Trump closes G20 summit by defending relationship with Putin",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T02:34:59.000Z"
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T14:22:58.000Z"
       },
       {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T01:44:27.000Z"
+        "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T14:21:56.000Z"
       },
       {
-        "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T00:25:42.000Z"
+        "title": "Florida couple charged after pet raccoon kills baby at nursery",
+        "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T14:08:06.000Z"
       },
       {
-        "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-        "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T00:23:55.000Z"
+        "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+        "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T13:27:46.000Z"
       },
       {
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-15T21:32:38.000Z"
+        "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+        "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T11:44:47.000Z"
       }
     ]
   }
