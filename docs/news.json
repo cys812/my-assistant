@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-16T14:47:28.492Z",
+  "updated": "2026-12-16T22:32:53.121Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[오늘의영상] 공중에 솟은 공 잡아서 골대에…화끈한 '앨리웁 덩크'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233637XJR",
-        "date": "2026-12-16T14:36:39.000Z"
+        "title": "베선트 \"中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217072703mRS",
+        "date": "2026-12-16T22:27:05.000Z"
       },
       {
-        "title": "메시는 '느낌표'·손흥민은 '물음표'…엇갈린 MLS 시즌",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233554koh",
-        "date": "2026-12-16T14:35:54.000Z"
+        "title": "[글로벌증시] 반도체 반등에 뉴욕증시 일제 상승",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217072049ddr",
+        "date": "2026-12-16T22:20:50.000Z"
       },
       {
-        "title": "모레노 축구대표팀 감독 입국…18일 취임 기자회견",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233509f8z",
-        "date": "2026-12-16T14:35:09.000Z"
+        "title": "[속보] 이 대통령, 임웅순 외교장관 임명안 재가",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217071945Ahr",
+        "date": "2026-12-16T22:19:46.000Z"
       },
       {
-        "title": "오심 줄었다는데…흔들리는 판정 신뢰, 해법은?",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233348OTJ",
-        "date": "2026-12-16T14:33:50.000Z"
+        "title": "[이시각헤드라인] 12월 17일 라이브투데이",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612170719129El",
+        "date": "2026-12-16T22:19:13.000Z"
       },
       {
-        "title": "'28득점 부키리치' 정관장, 흥국생명 완파",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216233158EP9",
-        "date": "2026-12-16T14:31:59.000Z"
+        "title": "[AM-PM] 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217071819I7O",
+        "date": "2026-12-16T22:18:19.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "국토부, 63조원급 신규고속도로 포함한 도로건설 계획 늦깎이 발표",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24163",
+          "date": "2026-12-17T01:04:47.000Z"
+        },
+        {
           "title": "“엔지니어링산업, 2027년 저점 통과 후 확장 국면”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24161",
           "date": "2026-12-16T17:20:21.000Z"
@@ -88,11 +93,6 @@
           "title": "한명식 협회장 “통합 엔지니어링이 산업 발전 방향”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24158",
           "date": "2026-12-16T09:40:05.000Z"
-        },
-        {
-          "title": "기후에너지환경부, 내년도 물 활용 시설 예산 '시나브로' 증액",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24156",
-          "date": "2026-12-15T17:50:28.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T14:22:58.000Z"
+        "title": "Latvian security guard jailed for spying for Russia",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T22:15:30.000Z"
       },
       {
-        "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
-        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T14:21:56.000Z"
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T21:50:42.000Z"
       },
       {
-        "title": "Florida couple charged after pet raccoon kills baby at nursery",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T14:08:06.000Z"
+        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T21:19:43.000Z"
       },
       {
-        "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-        "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T13:27:46.000Z"
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T20:46:34.000Z"
       },
       {
-        "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-        "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-16T11:44:47.000Z"
+        "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-16T19:26:16.000Z"
       }
     ]
   }
