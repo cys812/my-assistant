@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-17T20:25:18.434Z",
+  "updated": "2026-12-17T23:46:52.148Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "헌재 8시간반 평의서 '曺 탄핵심판' 논의 없어",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218052241NoX",
-        "date": "2026-12-17T20:22:42.000Z"
+        "title": "평택 위험물 창고 선반 붕괴…고립된 2명 구조 중",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218084400KLS",
+        "date": "2026-12-17T23:44:03.000Z"
       },
       {
-        "title": "삼성전자·레인보우로보틱스 내부정보로 24억 챙겨…12명 재판행",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218052115Z3b",
-        "date": "2026-12-17T20:21:16.000Z"
+        "title": "평택 위험물 창고 밤샘 구조…18시간째 수색 중",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218083937m5I",
+        "date": "2026-12-17T23:39:38.000Z"
       },
       {
-        "title": "'엡스틴파일법' 트럼프 거부권 의회서 무력화…2기서 첫 사례",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218051919kYP",
-        "date": "2026-12-17T20:19:20.000Z"
+        "title": "정성호 \"曺 탄핵 기각 땐 김민석 책임 불가피…정청래 발언은 부적절\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218083341mzm",
+        "date": "2026-12-17T23:33:43.000Z"
       },
       {
-        "title": "후라도 동결·디아즈 삭감…삼성과 동행 이어가",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218051137uOq",
-        "date": "2026-12-17T20:11:37.000Z"
+        "title": "엔비디아 11.9% 급등…뉴욕증시 이틀째 랠리",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218082904l73",
+        "date": "2026-12-17T23:29:04.000Z"
       },
       {
-        "title": "은행 대출 연체율 0.65%…10년 만에 최고치",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218051053YLy",
-        "date": "2026-12-17T20:10:54.000Z"
+        "title": "고려대, 2년만에 학생총회…'曺탄핵 규탄' 채택",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218082844p3F",
+        "date": "2026-12-17T23:28:45.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T23:45:51.000Z"
+      },
+      {
+        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
         "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T19:29:17.000Z"
+        "date": "2026-12-17T23:22:33.000Z"
+      },
+      {
+        "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+        "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T22:13:02.000Z"
+      },
+      {
+        "title": "At least 13 killed by mudslide in Peruvian Andes",
+        "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T20:51:07.000Z"
       },
       {
         "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
         "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-17T18:26:09.000Z"
-      },
-      {
-        "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-        "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T17:46:04.000Z"
-      },
-      {
-        "title": "Five countries first to receive cash from UN loss and damage climate fund",
-        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T16:38:34.000Z"
-      },
-      {
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T15:55:52.000Z"
       }
     ]
   }
