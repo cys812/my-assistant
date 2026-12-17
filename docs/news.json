@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-17T15:58:55.296Z",
+  "updated": "2026-12-17T20:25:18.434Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "페루 안데스 산사태로 주택 23채 매몰…최소 13명 사망",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218005340KHe",
-        "date": "2026-12-17T15:53:42.000Z"
+        "title": "헌재 8시간반 평의서 '曺 탄핵심판' 논의 없어",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218052241NoX",
+        "date": "2026-12-17T20:22:42.000Z"
       },
       {
-        "title": "러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR2026121800510225I",
-        "date": "2026-12-17T15:51:03.000Z"
+        "title": "삼성전자·레인보우로보틱스 내부정보로 24억 챙겨…12명 재판행",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218052115Z3b",
+        "date": "2026-12-17T20:21:16.000Z"
       },
       {
-        "title": "美 신규 실업수당 청구 57년 만에 최저…AI 해킹에 통계 왜곡 가능성",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218002213GF4",
-        "date": "2026-12-17T15:22:13.000Z"
+        "title": "'엡스틴파일법' 트럼프 거부권 의회서 무력화…2기서 첫 사례",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218051919kYP",
+        "date": "2026-12-17T20:19:20.000Z"
       },
       {
-        "title": "中 최장수 외교부 대변인 화춘잉, 1년여 만에 복귀",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218002202vGU",
-        "date": "2026-12-17T15:22:04.000Z"
+        "title": "후라도 동결·디아즈 삭감…삼성과 동행 이어가",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218051137uOq",
+        "date": "2026-12-17T20:11:37.000Z"
       },
       {
-        "title": "비 그치고 '겨울 추위'…오늘 중부 내륙 영하권",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218002047AAH",
-        "date": "2026-12-17T15:20:49.000Z"
+        "title": "은행 대출 연체율 0.65%…10년 만에 최고치",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218051053YLy",
+        "date": "2026-12-17T20:10:54.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T19:29:17.000Z"
+      },
+      {
+        "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+        "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T18:26:09.000Z"
+      },
+      {
+        "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+        "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T17:46:04.000Z"
+      },
+      {
+        "title": "Five countries first to receive cash from UN loss and damage climate fund",
+        "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-17T16:38:34.000Z"
+      },
+      {
         "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
         "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-17T15:55:52.000Z"
-      },
-      {
-        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-        "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T14:55:05.000Z"
-      },
-      {
-        "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-        "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T14:42:20.000Z"
-      },
-      {
-        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-        "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T14:03:48.000Z"
-      },
-      {
-        "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-        "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-17T13:52:29.000Z"
       }
     ]
   }
