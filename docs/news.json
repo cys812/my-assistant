@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-18T04:47:46.617Z",
+  "updated": "2026-12-18T11:02:04.433Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218134039SqA",
-        "date": "2026-12-18T04:40:41.000Z"
+        "title": "[이슈5] '서대문 빌라 화재' 20대 여성 구속…\"도주 우려\" 外",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218195009SEO",
+        "date": "2026-12-18T10:50:12.000Z"
       },
       {
-        "title": "EU '중독적 설계' 틱톡에 사상 최대 과징금",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218133812pZV",
-        "date": "2026-12-18T04:38:13.000Z"
+        "title": "정부, 日 안보 3문서 '독도 주장'에 강력 항의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218192147wpe",
+        "date": "2026-12-18T10:21:49.000Z"
       },
       {
-        "title": "중국 아역 출신 스타, 성폭행 혐의로 체포…부산영화제 수상 경력",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218133729Bcr",
-        "date": "2026-12-18T04:37:31.000Z"
+        "title": "조희대 측 \"소추권 남용\"…국회 측 입증 전략은",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218191649ndm",
+        "date": "2026-12-18T10:16:49.000Z"
       },
       {
-        "title": "주말 기온 '뚝' 올겨울 최저…강원산간 또 대설",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218133704OXR",
-        "date": "2026-12-18T04:37:07.000Z"
+        "title": "\"재판독립 침해 유감\"…법원 '릴레이 규탄' 계속",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218191357bVN",
+        "date": "2026-12-18T10:13:58.000Z"
       },
       {
-        "title": "[현장연결] 이 대통령, 페루 공식방문 마치고 다시 미국행",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218133557f0r",
-        "date": "2026-12-18T04:35:57.000Z"
+        "title": "[현장영상] 이 대통령, 미국 도착…트럼프와 곧 정상회담",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218191044f00",
+        "date": "2026-12-18T10:10:45.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "코이카, 페루 조선·제조업 인력 양성사업 추진",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24174",
+          "date": "2026-12-18T16:47:24.000Z"
+        },
+        {
+          "title": "환경영향평가에도 뒤쳐지는 도로부…“100억원만 넘어도 호실적”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24173",
+          "date": "2026-12-18T16:19:22.000Z"
+        },
+        {
           "title": "EDCF 사업도 “기성 밀린다”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24171",
           "date": "2026-12-18T10:01:29.000Z"
@@ -83,16 +93,6 @@
           "title": "가덕도신공항, 종합개발 로드맵 추진…협력체계 개편",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24169",
           "date": "2026-12-18T09:26:40.000Z"
-        },
-        {
-          "title": "“자율근무제 완전 구현하겠다” 통합 AI 구축 나선 태조엔지니어링",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24167",
-          "date": "2026-12-17T22:23:39.000Z"
-        },
-        {
-          "title": "[사당골]다가오는 호경기, 후진적 제도 개선부터",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24164",
-          "date": "2026-12-17T17:12:54.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-        "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-18T02:38:57.000Z"
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-18T10:55:10.000Z"
       },
       {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-18T02:02:10.000Z"
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+        "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-18T10:44:25.000Z"
       },
       {
-        "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-        "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-18T00:34:48.000Z"
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-18T08:22:27.000Z"
       },
       {
-        "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-18T00:32:48.000Z"
+        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-18T08:12:12.000Z"
       },
       {
-        "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-18T00:17:57.000Z"
+        "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+        "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-18T07:48:21.000Z"
       }
     ]
   }
