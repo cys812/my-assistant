@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19T05:38:33.744Z",
+  "updated": "2026-12-19T11:44:18.743Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH2026121914372779u",
-        "date": "2026-12-19T05:37:30.000Z"
+        "title": "몸 낮추며 민심 다독인 與…野, 주말 장외 여론전",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219202018VBJ",
+        "date": "2026-12-19T11:20:19.000Z"
       },
       {
-        "title": "유엔 사무총장 선출 실패…65년 만에 임시 대행 체제",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219143641O8Q",
-        "date": "2026-12-19T05:36:41.000Z"
+        "title": "워니 10호·마레이 5호 트리플더블…SK 역전승·LG 4연승",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219194008Aik",
+        "date": "2026-12-19T10:40:11.000Z"
       },
       {
-        "title": "개장 첫 주말 서울광장 스케이트장…나들이객 '북적'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219143549DWG",
-        "date": "2026-12-19T05:35:50.000Z"
+        "title": "[날씨] 휴일 '서울 -6도' 강추위…강원 산간 또 많은 눈",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219192309Ty1",
+        "date": "2026-12-19T10:23:10.000Z"
       },
       {
-        "title": "한국 미래농업 이끌 '농업기술명인' 5인 선정",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219143457Ioe",
-        "date": "2026-12-19T05:34:59.000Z"
+        "title": "완도 수산물직매장 인근 정박 어선서 불",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612191921182O6",
+        "date": "2026-12-19T10:21:19.000Z"
       },
       {
-        "title": "與 \"재판 독립 우려 이해…대학생 쓴소리 더 깊이 새길 것\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219142405mwv",
-        "date": "2026-12-19T05:24:07.000Z"
+        "title": "[날씨] 내일도 전국 영하권 추위…동쪽 중심 비나 눈",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612191847344DR",
+        "date": "2026-12-19T09:47:35.000Z"
       }
     ]
   },
@@ -102,6 +102,16 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T08:04:25.000Z"
+      },
+      {
+        "title": "US says thousands of Somali refugees could be deported",
+        "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T07:27:23.000Z"
+      },
+      {
         "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T05:13:33.000Z"
@@ -112,19 +122,9 @@
         "date": "2026-12-19T04:47:47.000Z"
       },
       {
-        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+        "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
         "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T03:33:24.000Z"
-      },
-      {
-        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T03:10:23.000Z"
-      },
-      {
-        "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-        "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T01:58:10.000Z"
       }
     ]
   }
