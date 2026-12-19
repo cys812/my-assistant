@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19T11:44:18.743Z",
+  "updated": "2026-12-19T16:48:46.376Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
+        "title": "아르헨 실업률 8.3%…긴축정책에 산업·기업 붕괴 가속",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219235310mCA",
+        "date": "2026-12-19T14:53:12.000Z"
+      },
+      {
+        "title": "독일 베를린 성탄마켓 테러 모의 IS 추종자 체포",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219234406DyK",
+        "date": "2026-12-19T14:44:08.000Z"
+      },
+      {
+        "title": "서울 종로 금은방 턴 50대 남성…경찰, 구속영장 신청",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219232936scF",
+        "date": "2026-12-19T14:29:38.000Z"
+      },
+      {
+        "title": "이 대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219225732YUh",
+        "date": "2026-12-19T13:57:33.000Z"
+      },
+      {
         "title": "몸 낮추며 민심 다독인 與…野, 주말 장외 여론전",
         "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219202018VBJ",
         "date": "2026-12-19T11:20:19.000Z"
-      },
-      {
-        "title": "워니 10호·마레이 5호 트리플더블…SK 역전승·LG 4연승",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219194008Aik",
-        "date": "2026-12-19T10:40:11.000Z"
-      },
-      {
-        "title": "[날씨] 휴일 '서울 -6도' 강추위…강원 산간 또 많은 눈",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219192309Ty1",
-        "date": "2026-12-19T10:23:10.000Z"
-      },
-      {
-        "title": "완도 수산물직매장 인근 정박 어선서 불",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612191921182O6",
-        "date": "2026-12-19T10:21:19.000Z"
-      },
-      {
-        "title": "[날씨] 내일도 전국 영하권 추위…동쪽 중심 비나 눈",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612191847344DR",
-        "date": "2026-12-19T09:47:35.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T16:20:25.000Z"
+      },
+      {
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T15:59:59.000Z"
+      },
+      {
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T13:01:23.000Z"
+      },
+      {
+        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
         "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T08:04:25.000Z"
+        "date": "2026-12-19T12:37:58.000Z"
       },
       {
         "title": "US says thousands of Somali refugees could be deported",
         "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T07:27:23.000Z"
-      },
-      {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T05:13:33.000Z"
-      },
-      {
-        "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-        "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T04:47:47.000Z"
-      },
-      {
-        "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-        "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T03:33:24.000Z"
       }
     ]
   }
