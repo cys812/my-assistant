@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19T20:08:47.292Z",
+  "updated": "2026-12-19T23:20:47.965Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없는 선택\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220033721RDz",
-        "date": "2026-12-19T18:37:23.000Z"
+        "title": "'배준호 선발' 스토크시티, 번리와 3-3 난타전…2경기 연속 무패",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612200811495nu",
+        "date": "2026-12-19T23:11:51.000Z"
       },
       {
-        "title": "\"호르무즈 선박 피폭, 기뢰라는 이란 주장은 근거 희박\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220032558kJA",
-        "date": "2026-12-19T18:25:58.000Z"
+        "title": "스완지 엄지성, 2경기 연속 골…시즌 공격포인트 6골·4도움",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220080108r7o",
+        "date": "2026-12-19T23:01:11.000Z"
       },
       {
-        "title": "미, 일본 안보문서 개정에 \"미일동맹 강화에 진전\" 환영",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220032356spt",
-        "date": "2026-12-19T18:23:58.000Z"
+        "title": "새벽 서울 서대문구 아파트서 불…주민 43명 대피",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220071651p5l",
+        "date": "2026-12-19T22:16:52.000Z"
       },
       {
-        "title": "이란 혁명수비대 \"호르무즈서 하루 사이 유조선 4척 폭발\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612200319509gU",
-        "date": "2026-12-19T18:19:51.000Z"
+        "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220070412zkt",
+        "date": "2026-12-19T22:04:12.000Z"
       },
       {
-        "title": "아르헨 실업률 8.3%…긴축정책에 산업·기업 붕괴 가속",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219235310mCA",
-        "date": "2026-12-19T14:53:12.000Z"
+        "title": "김정은, 당 전원회의서 '중요 연설'…\"국가발전 투쟁 지침 명시\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220070203CRl",
+        "date": "2026-12-19T22:02:06.000Z"
       }
     ]
   },
@@ -102,6 +102,16 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T23:05:29.000Z"
+      },
+      {
+        "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T20:38:17.000Z"
+      },
+      {
         "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
         "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T19:12:38.000Z"
@@ -115,16 +125,6 @@
         "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T17:22:40.000Z"
-      },
-      {
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T15:59:59.000Z"
-      },
-      {
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T13:01:23.000Z"
       }
     ]
   }
