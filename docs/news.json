@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19T16:48:46.376Z",
+  "updated": "2026-12-19T20:08:47.292Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
+        "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없는 선택\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220033721RDz",
+        "date": "2026-12-19T18:37:23.000Z"
+      },
+      {
+        "title": "\"호르무즈 선박 피폭, 기뢰라는 이란 주장은 근거 희박\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220032558kJA",
+        "date": "2026-12-19T18:25:58.000Z"
+      },
+      {
+        "title": "미, 일본 안보문서 개정에 \"미일동맹 강화에 진전\" 환영",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220032356spt",
+        "date": "2026-12-19T18:23:58.000Z"
+      },
+      {
+        "title": "이란 혁명수비대 \"호르무즈서 하루 사이 유조선 4척 폭발\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612200319509gU",
+        "date": "2026-12-19T18:19:51.000Z"
+      },
+      {
         "title": "아르헨 실업률 8.3%…긴축정책에 산업·기업 붕괴 가속",
         "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219235310mCA",
         "date": "2026-12-19T14:53:12.000Z"
-      },
-      {
-        "title": "독일 베를린 성탄마켓 테러 모의 IS 추종자 체포",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219234406DyK",
-        "date": "2026-12-19T14:44:08.000Z"
-      },
-      {
-        "title": "서울 종로 금은방 턴 50대 남성…경찰, 구속영장 신청",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219232936scF",
-        "date": "2026-12-19T14:29:38.000Z"
-      },
-      {
-        "title": "이 대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219225732YUh",
-        "date": "2026-12-19T13:57:33.000Z"
-      },
-      {
-        "title": "몸 낮추며 민심 다독인 與…野, 주말 장외 여론전",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261219202018VBJ",
-        "date": "2026-12-19T11:20:19.000Z"
       }
     ]
   },
@@ -102,9 +102,19 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T19:12:38.000Z"
+      },
+      {
+        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-19T19:07:20.000Z"
+      },
+      {
         "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
         "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T16:20:25.000Z"
+        "date": "2026-12-19T17:22:40.000Z"
       },
       {
         "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -115,16 +125,6 @@
         "title": "Sydney to host William's environmental Earthshot Prize in 2027",
         "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T13:01:23.000Z"
-      },
-      {
-        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T12:37:58.000Z"
-      },
-      {
-        "title": "US says thousands of Somali refugees could be deported",
-        "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T07:27:23.000Z"
       }
     ]
   }
