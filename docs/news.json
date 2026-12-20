@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-19T23:20:47.965Z",
+  "updated": "2026-12-20T02:13:18.427Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "'배준호 선발' 스토크시티, 번리와 3-3 난타전…2경기 연속 무패",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612200811495nu",
-        "date": "2026-12-19T23:11:51.000Z"
+        "title": "'曺 탄핵' 국회 대리인단에 한동수·서상범·이금규 등 9명",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220111008Qtv",
+        "date": "2026-12-20T02:10:08.000Z"
       },
       {
-        "title": "스완지 엄지성, 2경기 연속 골…시즌 공격포인트 6골·4도움",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220080108r7o",
-        "date": "2026-12-19T23:01:11.000Z"
+        "title": "[속보] 與 조희대 탄핵소추 국회 대리인단 명단 발표",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH2026122011093707L",
+        "date": "2026-12-20T02:09:37.000Z"
       },
       {
-        "title": "새벽 서울 서대문구 아파트서 불…주민 43명 대피",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220071651p5l",
-        "date": "2026-12-19T22:16:52.000Z"
+        "title": "국힘 \"굴욕적 들러리 외교\"…한미정상회담 결과 맹공",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220110924egn",
+        "date": "2026-12-20T02:09:25.000Z"
       },
       {
-        "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220070412zkt",
-        "date": "2026-12-19T22:04:12.000Z"
+        "title": "[날씨] 영하권 추위 속 동쪽 중심 눈·비…강원 산간 또 폭설",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220110829cgf",
+        "date": "2026-12-20T02:08:30.000Z"
       },
       {
-        "title": "김정은, 당 전원회의서 '중요 연설'…\"국가발전 투쟁 지침 명시\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220070203CRl",
-        "date": "2026-12-19T22:02:06.000Z"
+        "title": "영국 BBC, 김민수 성장 가능성에 주목…\"우승하고도 동네 공원서 개인 훈련\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220110052KTf",
+        "date": "2026-12-20T02:00:54.000Z"
       }
     ]
   },
@@ -102,12 +102,22 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T01:15:27.000Z"
+      },
+      {
+        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+        "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T00:49:44.000Z"
+      },
+      {
         "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
         "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T23:05:29.000Z"
       },
       {
-        "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
         "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T20:38:17.000Z"
       },
@@ -115,16 +125,6 @@
         "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
         "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-19T19:12:38.000Z"
-      },
-      {
-        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-        "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T19:07:20.000Z"
-      },
-      {
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-19T17:22:40.000Z"
       }
     ]
   }
