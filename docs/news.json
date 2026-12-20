@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-20T08:39:23.075Z",
+  "updated": "2026-12-20T15:09:27.324Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "\"美, 고위직 노린 '이란 더티밤 위협' 정보에 경호 강화\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220173245q6D",
-        "date": "2026-12-20T08:32:46.000Z"
+        "title": "전남광주 보성군 오봉산서 불…2시간 만에 주불 진화",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220234603Zxe",
+        "date": "2026-12-20T14:46:05.000Z"
       },
       {
-        "title": "[이시각헤드라인] 12월 20일 일요와이드 (17시)",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612201714262QN",
-        "date": "2026-12-20T08:14:27.000Z"
+        "title": "산업인력공단, 외부 공격으로 고객 8만839명 개인정보 유출",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220220509dBO",
+        "date": "2026-12-20T13:05:11.000Z"
       },
       {
-        "title": "[날씨] 내일도 영하권 겨울 추위…아침까지 동해안 대설",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612201713305Pz",
-        "date": "2026-12-20T08:13:30.000Z"
+        "title": "[단독] 중고 거래한다더니 돌연 흉기 위협…도주한 용의자 사망",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220200145opY",
+        "date": "2026-12-20T11:01:46.000Z"
       },
       {
-        "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대 실적",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612201708291LN",
-        "date": "2026-12-20T08:08:30.000Z"
+        "title": "당정 \"정년연장에 따른 청년·고령층 지원책 마련…상생고용추진단 구성\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220195807C3q",
+        "date": "2026-12-20T10:58:09.000Z"
       },
       {
-        "title": "국립공원 금정산 첫 함박눈…부산 올겨울 첫눈",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220165429zla",
-        "date": "2026-12-20T07:54:32.000Z"
+        "title": "[날씨] 내일 아침 서울 -4도 영하권 추위…아침까지 동해안 눈비",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220195250bS6",
+        "date": "2026-12-20T10:52:51.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Dozens injured as Israel anti-government protests turn violent",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T14:42:11.000Z"
+      },
+      {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T14:38:23.000Z"
+      },
+      {
+        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T13:11:23.000Z"
+      },
+      {
+        "title": "Jordan executes three men over deadly church shooting",
+        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T11:32:25.000Z"
+      },
+      {
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T05:48:41.000Z"
-      },
-      {
-        "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-        "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T05:26:43.000Z"
-      },
-      {
-        "title": "Vance calls out hecklers as he's booed at conservative conference",
-        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T04:15:07.000Z"
-      },
-      {
-        "title": "Serbia seeks international help to investigate factory explosion",
-        "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T02:00:53.000Z"
-      },
-      {
-        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-        "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T01:15:27.000Z"
+        "date": "2026-12-20T11:14:22.000Z"
       }
     ]
   }
