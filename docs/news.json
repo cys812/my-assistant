@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-20T19:30:50.187Z",
+  "updated": "2026-12-20T22:41:22.018Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "노동절 다음날 결선 논란…프랑스, 대선 날짜 \"며칠 내 결정\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221032119mhW",
-        "date": "2026-12-20T18:21:19.000Z"
+        "title": "美 국방수권법 연내 처리 무산…주한미군 감축 견제 공백",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221073834ZBy",
+        "date": "2026-12-20T22:38:34.000Z"
       },
       {
-        "title": "헤즈볼라 반정부 집회서 총기난사…최소 2명 사망",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612210236356A9",
-        "date": "2026-12-20T17:36:36.000Z"
+        "title": "[단독] 중고 거래 한다더니 흉기 위협·폭행…도주한 용의자 숨진 채 발견",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221073634C2P",
+        "date": "2026-12-20T22:36:34.000Z"
       },
       {
-        "title": "WSJ \"보안 점검용 AI도구 '아르텍스' 전세계 해킹 주무기로\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221022201MnR",
-        "date": "2026-12-20T17:22:02.000Z"
+        "title": "국힘·개혁신당, 청와대 앞 '탄핵 규탄' 공동회견",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221073455lOy",
+        "date": "2026-12-20T22:34:58.000Z"
       },
       {
-        "title": "미 정보당국, '부정선거 보고서' 완성…트럼프·의회에 보고",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR2026122102182652f",
-        "date": "2026-12-20T17:18:26.000Z"
+        "title": "대구·포항 첫눈…서울 체감 -10도 강추위",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221073407sKE",
+        "date": "2026-12-20T22:34:09.000Z"
       },
       {
-        "title": "미 국방수권법 연내처리 무산…주한미군감축·전작권 등 영향 주목",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221011820LT1",
-        "date": "2026-12-20T16:18:21.000Z"
+        "title": "[이시각헤드라인] 12월 21일 라이브투데이",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221072722Bgd",
+        "date": "2026-12-20T22:27:22.000Z"
       }
     ]
   },
@@ -102,6 +102,11 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-20T22:19:15.000Z"
+      },
+      {
         "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-20T17:57:08.000Z"
@@ -115,11 +120,6 @@
         "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
         "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-20T16:23:27.000Z"
-      },
-      {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T15:50:30.000Z"
       },
       {
         "title": "Vance calls out hecklers as he's booed at conservative conference",
