@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-21T01:56:27.342Z",
+  "updated": "2026-12-21T08:38:42.501Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "사채업 고수익 미끼로 43억 가로챈 40대 실형",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221105232l92",
-        "date": "2026-12-21T01:52:34.000Z"
+        "title": "FC서울 정하원, 조규성과 한솥밥…내년 4월 미트윌란 합류",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612211736592NE",
+        "date": "2026-12-21T08:37:02.000Z"
       },
       {
-        "title": "\"AI 에이전트가 스스로 목표 추구\"…오픈AI서 사고",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221105157e70",
-        "date": "2026-12-21T01:51:58.000Z"
+        "title": "[속보] 헌재 \"오늘 재판관 회의, 29일 변론기일 준비 구체적 논의\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221173439Lok",
+        "date": "2026-12-21T08:34:40.000Z"
       },
       {
-        "title": "당진 필경사 심훈 향나무, 산림청 국가산림문화자산 지정",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221104919ZMH",
-        "date": "2026-12-21T01:49:21.000Z"
+        "title": "[날씨] 내일 겨울 추위 누그러져…곳곳 빙판길 조심",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221173336Tte",
+        "date": "2026-12-21T08:33:37.000Z"
       },
       {
-        "title": "해외 범죄 조직에 대포통장 넘긴 일당 9명 검거",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221104849z18",
-        "date": "2026-12-21T01:48:51.000Z"
+        "title": "中, 美상원 반도체 수출통제법 통과에…\"단호히 조치할 것\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221173332cDB",
+        "date": "2026-12-21T08:33:34.000Z"
       },
       {
-        "title": "'천안 아동학대 치사'…교회 목사 징역 12년·외조모 9년",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221104832Bd4",
-        "date": "2026-12-21T01:48:33.000Z"
+        "title": "靑 \"해외 도피사범 송환…범죄수익 환수\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261221173256tnf",
+        "date": "2026-12-21T08:32:58.000Z"
       }
     ]
   },
@@ -70,6 +70,21 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "위례과천선, CTX 제3자 제안공고 수순",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24183",
+          "date": "2026-12-21T14:13:37.000Z"
+        },
+        {
+          "title": "“40분으로 단축” 용인~광주 고속화도로 민투심 통과",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24180",
+          "date": "2026-12-21T13:49:23.000Z"
+        },
+        {
+          "title": "[부고]박선영(한국엔지니어링협회 정잭기획팀 부장)씨 빙부상",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24181",
+          "date": "2026-12-21T13:48:18.000Z"
+        },
+        {
           "title": "코이카, 페루 조선·제조업 인력 양성사업 추진",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24174",
           "date": "2026-12-18T16:47:24.000Z"
@@ -78,21 +93,6 @@
           "title": "환경영향평가에도 뒤쳐지는 도로부…“100억원만 넘어도 호실적”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24173",
           "date": "2026-12-18T16:19:22.000Z"
-        },
-        {
-          "title": "EDCF 사업도 “기성 밀린다”",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24171",
-          "date": "2026-12-18T10:01:29.000Z"
-        },
-        {
-          "title": "검단 드림로-원당대로 연결도로, 개통 임박…사업비 322억원",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24170",
-          "date": "2026-12-18T09:44:10.000Z"
-        },
-        {
-          "title": "가덕도신공항, 종합개발 로드맵 추진…협력체계 개편",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24169",
-          "date": "2026-12-18T09:26:40.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+        "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T07:25:04.000Z"
+      },
+      {
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T22:19:15.000Z"
+        "date": "2026-12-21T06:32:34.000Z"
       },
       {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T17:57:08.000Z"
+        "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+        "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T06:24:40.000Z"
       },
       {
-        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T17:12:28.000Z"
+        "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+        "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T06:10:07.000Z"
       },
       {
-        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T16:23:27.000Z"
-      },
-      {
-        "title": "Vance calls out hecklers as he's booed at conservative conference",
-        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-20T15:29:13.000Z"
+        "title": "Four Seasons singer Frankie Valli has died aged 92",
+        "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T05:35:00.000Z"
       }
     ]
   }
