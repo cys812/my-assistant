@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-22T07:51:35.452Z",
+  "updated": "2026-12-22T15:41:43.852Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "삼성전자 하반기 성과급…메모리 100%·모바일·TV 25%",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222164737c1R",
-        "date": "2026-12-22T07:47:39.000Z"
+        "title": "강상희 전기연구원장 재산 69억…靑 김성완 9억",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223002658zxx",
+        "date": "2026-12-22T15:27:00.000Z"
       },
       {
-        "title": "충남대, '대법원장 탄핵' 학생총회 소집 논의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164604PhU",
-        "date": "2026-12-22T07:46:05.000Z"
+        "title": "정부, 공공기관 2차 이전 대상·지역 발표",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223002024fNL",
+        "date": "2026-12-22T15:20:26.000Z"
       },
       {
-        "title": "서울대도 '탄핵규탄 채택' 논의…잠시 뒤 학생총회",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164215rpU",
-        "date": "2026-12-22T07:42:16.000Z"
+        "title": "헌재, 오늘 재판소원 첫 선고…'재제청' 권한쟁의도",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612230019431FS",
+        "date": "2026-12-22T15:19:44.000Z"
       },
       {
-        "title": "조희대 측 \"대법관 증인신문 위헌\"…입증계획 제출",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164200vfN",
-        "date": "2026-12-22T07:42:03.000Z"
+        "title": "[속보] 서울대, '탄핵 규탄' 결의안 가결…찬성 95.8%",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223001517v6q",
+        "date": "2026-12-22T15:15:20.000Z"
       },
       {
-        "title": "中왕이, 임웅순 신임 외교장관에 축전…\"한중 관계 발전 희망\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612221636480Yr",
-        "date": "2026-12-22T07:36:51.000Z"
+        "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223000823l6g",
+        "date": "2026-12-22T15:08:25.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "title": "Judges to deliver verdict in trial over Maradona's death",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T15:23:32.000Z"
+      },
+      {
+        "title": "China and EU criticise US move to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T06:54:51.000Z"
+        "date": "2026-12-22T14:38:28.000Z"
       },
       {
-        "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T03:36:05.000Z"
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T14:07:48.000Z"
       },
       {
-        "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-        "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T00:34:03.000Z"
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T12:57:35.000Z"
       },
       {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T23:06:49.000Z"
-      },
-      {
-        "title": "Why Canada is asking citizens to keep cash on hand",
-        "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T23:02:47.000Z"
+        "title": "Iran blames US for deadly drone strike in Iraq",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T12:47:13.000Z"
       }
     ]
   }
