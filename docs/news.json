@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-21T18:46:03.087Z",
+  "updated": "2026-12-22T01:15:30.580Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222031241G3m",
-        "date": "2026-12-21T18:12:43.000Z"
+        "title": "[현장연결] 이 대통령 \"모두의 AI 출시 1주일…개선 필요점 많아\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101428dcK",
+        "date": "2026-12-22T01:14:28.000Z"
       },
       {
-        "title": "경북대, 曺탄핵 반대 학생총회 소집 결정",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222020726be8",
-        "date": "2026-12-21T17:07:28.000Z"
+        "title": "美 행정부, 유입인구 감소 환영…\"유례없는 위업\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101230dOq",
+        "date": "2026-12-22T01:12:31.000Z"
       },
       {
-        "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222020339IBq",
-        "date": "2026-12-21T17:03:40.000Z"
+        "title": "靑, '美 주병기 교체 요구설'에 \"사실 아냐\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101134psy",
+        "date": "2026-12-22T01:11:34.000Z"
       },
       {
-        "title": "전남대·포스텍, 내일 '대법원장 탄핵소추' 학생총회",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222010754wdX",
-        "date": "2026-12-21T16:07:56.000Z"
+        "title": "중국車 지난달 유럽시장 점유율 14% 육박…사상 두 번째로 높아",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222100624Zvh",
+        "date": "2026-12-22T01:06:24.000Z"
       },
       {
-        "title": "중앙대, 탄핵 규탄 가결…연세대도 학생총회",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222010705bVP",
-        "date": "2026-12-21T16:07:06.000Z"
+        "title": "靑, 조희대 탄핵 대학가 반발에 \"헌재가 독립적 판단할 것\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612221000497J0",
+        "date": "2026-12-22T01:00:51.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "국토부, GTX-A 삼성역 기둥보강 방향으로 사실상 '최종 가닥'",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24186",
+          "date": "2026-12-22T09:32:51.000Z"
+        },
+        {
+          "title": "엔협, 온라인 취업박람회 완료…402명 채용",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24185",
+          "date": "2026-12-22T09:15:22.000Z"
+        },
+        {
           "title": "현대건설, 파푸아뉴기니서 600만톤급 LNG 처리시설 EPC 수주",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24184",
           "date": "2026-12-21T23:27:42.000Z"
@@ -83,16 +93,6 @@
           "title": "“40분으로 단축” 용인~광주 고속화도로 민투심 통과",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24180",
           "date": "2026-12-21T13:49:23.000Z"
-        },
-        {
-          "title": "[부고]박선영(한국엔지니어링협회 정잭기획팀 부장)씨 빙부상",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24181",
-          "date": "2026-12-21T13:48:18.000Z"
-        },
-        {
-          "title": "코이카, 페루 조선·제조업 인력 양성사업 추진",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24174",
-          "date": "2026-12-18T16:47:24.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T17:47:35.000Z"
+        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T23:06:49.000Z"
       },
       {
-        "title": "Greenland's PM says plan made in case he was seized by US",
-        "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T16:47:35.000Z"
+        "title": "Why Canada is asking citizens to keep cash on hand",
+        "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T23:02:47.000Z"
       },
       {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T15:54:41.000Z"
-      },
-      {
-        "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T15:23:05.000Z"
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T22:52:24.000Z"
       },
       {
         "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
         "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T14:53:39.000Z"
+        "date": "2026-12-21T22:46:57.000Z"
+      },
+      {
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-21T22:44:35.000Z"
       }
     ]
   }
