@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-22T01:15:30.580Z",
+  "updated": "2026-12-22T07:51:35.452Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[현장연결] 이 대통령 \"모두의 AI 출시 1주일…개선 필요점 많아\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101428dcK",
-        "date": "2026-12-22T01:14:28.000Z"
+        "title": "삼성전자 하반기 성과급…메모리 100%·모바일·TV 25%",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222164737c1R",
+        "date": "2026-12-22T07:47:39.000Z"
       },
       {
-        "title": "美 행정부, 유입인구 감소 환영…\"유례없는 위업\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101230dOq",
-        "date": "2026-12-22T01:12:31.000Z"
+        "title": "충남대, '대법원장 탄핵' 학생총회 소집 논의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164604PhU",
+        "date": "2026-12-22T07:46:05.000Z"
       },
       {
-        "title": "靑, '美 주병기 교체 요구설'에 \"사실 아냐\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222101134psy",
-        "date": "2026-12-22T01:11:34.000Z"
+        "title": "서울대도 '탄핵규탄 채택' 논의…잠시 뒤 학생총회",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164215rpU",
+        "date": "2026-12-22T07:42:16.000Z"
       },
       {
-        "title": "중국車 지난달 유럽시장 점유율 14% 육박…사상 두 번째로 높아",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222100624Zvh",
-        "date": "2026-12-22T01:06:24.000Z"
+        "title": "조희대 측 \"대법관 증인신문 위헌\"…입증계획 제출",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261222164200vfN",
+        "date": "2026-12-22T07:42:03.000Z"
       },
       {
-        "title": "靑, 조희대 탄핵 대학가 반발에 \"헌재가 독립적 판단할 것\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612221000497J0",
-        "date": "2026-12-22T01:00:51.000Z"
+        "title": "中왕이, 임웅순 신임 외교장관에 축전…\"한중 관계 발전 희망\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612221636480Yr",
+        "date": "2026-12-22T07:36:51.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "[인터뷰]박승훈 위즈코어 대표 “AI시대, 경력보다 디테일이 경쟁력”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24190",
+          "date": "2026-12-22T14:43:14.000Z"
+        },
+        {
+          "title": "한국종합기술+일신, 함양-울산 고속도로 2공구 수주 예약",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24191",
+          "date": "2026-12-22T14:42:28.000Z"
+        },
+        {
+          "title": "화성 동탄트램, 주요 시설물 설계 구체화",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24189",
+          "date": "2026-12-22T13:42:18.000Z"
+        },
+        {
+          "title": "12월 4주 엔지니어링 주간 입낙찰 동향",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24187",
+          "date": "2026-12-22T10:33:20.000Z"
+        },
+        {
           "title": "국토부, GTX-A 삼성역 기둥보강 방향으로 사실상 '최종 가닥'",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24186",
           "date": "2026-12-22T09:32:51.000Z"
-        },
-        {
-          "title": "엔협, 온라인 취업박람회 완료…402명 채용",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24185",
-          "date": "2026-12-22T09:15:22.000Z"
-        },
-        {
-          "title": "현대건설, 파푸아뉴기니서 600만톤급 LNG 처리시설 EPC 수주",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24184",
-          "date": "2026-12-21T23:27:42.000Z"
-        },
-        {
-          "title": "위례과천선, CTX 제3자 제안공고 수순",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24183",
-          "date": "2026-12-21T14:13:37.000Z"
-        },
-        {
-          "title": "“40분으로 단축” 용인~광주 고속화도로 민투심 통과",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24180",
-          "date": "2026-12-21T13:49:23.000Z"
         }
       ]
     }
@@ -102,6 +102,21 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T06:54:51.000Z"
+      },
+      {
+        "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T03:36:05.000Z"
+      },
+      {
+        "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+        "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T00:34:03.000Z"
+      },
+      {
         "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
         "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-21T23:06:49.000Z"
@@ -110,21 +125,6 @@
         "title": "Why Canada is asking citizens to keep cash on hand",
         "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-21T23:02:47.000Z"
-      },
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T22:52:24.000Z"
-      },
-      {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T22:46:57.000Z"
-      },
-      {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-21T22:44:35.000Z"
       }
     ]
   }
