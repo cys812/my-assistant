@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-22T15:41:43.852Z",
+  "updated": "2026-12-22T21:19:19.553Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "강상희 전기연구원장 재산 69억…靑 김성완 9억",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223002658zxx",
-        "date": "2026-12-22T15:27:00.000Z"
+        "title": "세르비아 폭발 사망 20명으로 증가…러시아, 배후설 거듭 부인",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223061558E5s",
+        "date": "2026-12-22T21:16:01.000Z"
       },
       {
-        "title": "정부, 공공기관 2차 이전 대상·지역 발표",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223002024fNL",
-        "date": "2026-12-22T15:20:26.000Z"
+        "title": "[날씨클릭] 오늘도 심한 추위 없어…성탄절 연휴 최강 한파",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223061518HZC",
+        "date": "2026-12-22T21:15:19.000Z"
       },
       {
-        "title": "헌재, 오늘 재판소원 첫 선고…'재제청' 권한쟁의도",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612230019431FS",
-        "date": "2026-12-22T15:19:44.000Z"
+        "title": "'美명문대 관문' 경시대회서 AI 부정행위 의혹…다음달 재시험",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223061234ee6",
+        "date": "2026-12-22T21:12:36.000Z"
       },
       {
-        "title": "[속보] 서울대, '탄핵 규탄' 결의안 가결…찬성 95.8%",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223001517v6q",
-        "date": "2026-12-22T15:15:20.000Z"
+        "title": "페루, 또 산사태로 23명 사망…엘니뇨 폭우에 지반 약해졌나",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223060729d17",
+        "date": "2026-12-22T21:07:30.000Z"
       },
       {
-        "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223000823l6g",
-        "date": "2026-12-22T15:08:25.000Z"
+        "title": "'백악관 옆 금싸라기 땅' 헐값 매입…트럼프 재단 특혜 논란",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223060359rwM",
+        "date": "2026-12-22T21:03:59.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Judges to deliver verdict in trial over Maradona's death",
+        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T21:08:21.000Z"
+      },
+      {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T20:04:03.000Z"
+      },
+      {
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+        "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T18:05:19.000Z"
+      },
+      {
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
         "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T15:23:32.000Z"
+        "date": "2026-12-22T17:58:06.000Z"
       },
       {
-        "title": "China and EU criticise US move to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T14:38:28.000Z"
-      },
-      {
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T14:07:48.000Z"
-      },
-      {
-        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T12:57:35.000Z"
-      },
-      {
-        "title": "Iran blames US for deadly drone strike in Iraq",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T12:47:13.000Z"
+        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+        "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T17:38:10.000Z"
       }
     ]
   }
