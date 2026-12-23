@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-23T15:57:27.704Z",
+  "updated": "2026-12-23T21:09:54.560Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[단독] 축구계 혈세 낭비 추적 박차…감사원 2주 연장조사",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224005228b0D",
-        "date": "2026-12-23T15:52:30.000Z"
+        "title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224060543m4v",
+        "date": "2026-12-23T21:05:43.000Z"
       },
       {
-        "title": "내년 서울 집값 '상저하고'…전셋값은 3.7%↑",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224004951B1p",
-        "date": "2026-12-23T15:49:53.000Z"
+        "title": "공공기관 지방이전 발표…국토부 홈페이지 '먹통'",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224060324Akw",
+        "date": "2026-12-23T21:03:24.000Z"
       },
       {
-        "title": "할리우드 명배우 겸 감독 클린트 이스트우드 별세",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224004346eki",
-        "date": "2026-12-23T15:43:47.000Z"
+        "title": "마이클 조던 여전한 이름값…한정판 카드 한 장에 '75억 원'",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261222151735tcH",
+        "date": "2026-12-23T21:01:02.000Z"
       },
       {
-        "title": "\"美상무부, 블랙리스트 등재 권고 무시\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612240043121tK",
-        "date": "2026-12-23T15:43:13.000Z"
+        "title": "강원대·한림대 28일 긴급 학생총회…탄핵소추안 규탄 결의",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH2026122406001561E",
+        "date": "2026-12-23T21:00:16.000Z"
       },
       {
-        "title": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발할 것\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224004238R70",
-        "date": "2026-12-23T15:42:40.000Z"
+        "title": "국회 앞 대학생 총궐기…전남대도 \"탄핵 반대\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224055912qtN",
+        "date": "2026-12-23T20:59:13.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-23T15:26:37.000Z"
-      },
-      {
-        "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-        "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-23T14:08:12.000Z"
-      },
-      {
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-23T13:37:26.000Z"
+        "date": "2026-12-23T18:43:15.000Z"
       },
       {
         "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
         "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-23T13:25:05.000Z"
+        "date": "2026-12-23T16:56:28.000Z"
       },
       {
-        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-23T12:36:17.000Z"
+        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-23T16:54:36.000Z"
+      },
+      {
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-23T16:02:19.000Z"
+      },
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-23T15:26:37.000Z"
       }
     ]
   }
