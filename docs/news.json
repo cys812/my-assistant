@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-22T21:19:19.553Z",
+  "updated": "2026-12-23T01:37:55.518Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "세르비아 폭발 사망 20명으로 증가…러시아, 배후설 거듭 부인",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223061558E5s",
-        "date": "2026-12-22T21:16:01.000Z"
+        "title": "한국은행 '세종'·농협 '전북'으로…공공기관 174개 지방이전",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223103637Jrw",
+        "date": "2026-12-23T01:36:38.000Z"
       },
       {
-        "title": "[날씨클릭] 오늘도 심한 추위 없어…성탄절 연휴 최강 한파",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261223061518HZC",
-        "date": "2026-12-22T21:15:19.000Z"
+        "title": "국립부경대도 28일 '대법원장 탄핵 규탄' 학생총회",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223103211jjD",
+        "date": "2026-12-23T01:32:11.000Z"
       },
       {
-        "title": "'美명문대 관문' 경시대회서 AI 부정행위 의혹…다음달 재시험",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223061234ee6",
-        "date": "2026-12-22T21:12:36.000Z"
+        "title": "충남·대전·세종간 교통망 확충…계룡~대전·세종~천안 정부안 반영",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612231032008gx",
+        "date": "2026-12-23T01:32:01.000Z"
       },
       {
-        "title": "페루, 또 산사태로 23명 사망…엘니뇨 폭우에 지반 약해졌나",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223060729d17",
-        "date": "2026-12-22T21:07:30.000Z"
+        "title": "이스라엘 정권 교체에도…올겨울 가자지구서 어린이 5명 동사",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612231031539e5",
+        "date": "2026-12-23T01:31:55.000Z"
       },
       {
-        "title": "'백악관 옆 금싸라기 땅' 헐값 매입…트럼프 재단 특혜 논란",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223060359rwM",
-        "date": "2026-12-22T21:03:59.000Z"
+        "title": "한미, 전작권 전환 맞춰 작계 최신화…강신철 \"당연히 업데이트해야\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223102556pZX",
+        "date": "2026-12-23T01:25:58.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T21:08:21.000Z"
+        "date": "2026-12-23T01:08:35.000Z"
+      },
+      {
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T22:17:03.000Z"
+      },
+      {
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T21:32:03.000Z"
+      },
+      {
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-22T20:13:34.000Z"
       },
       {
         "title": "What we know about Ukraine's new ballistic missile",
         "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-22T20:04:03.000Z"
-      },
-      {
-        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-        "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T18:05:19.000Z"
-      },
-      {
-        "title": "Six members of Maradona's medical team guilty of contributing to his death",
-        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T17:58:06.000Z"
-      },
-      {
-        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-        "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-22T17:38:10.000Z"
       }
     ]
   }
