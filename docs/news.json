@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-24T08:33:19.505Z",
+  "updated": "2026-12-24T15:52:31.566Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[날씨] 성탄절 연휴 최강 한파…서해안 최대 30㎝ 폭설",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224173239vn3",
-        "date": "2026-12-24T08:32:40.000Z"
+        "title": "부품 줍고 주차 안내까지…휴머노이드 어디까지 왔나",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225004334zPM",
+        "date": "2026-12-24T15:43:35.000Z"
       },
       {
-        "title": "개인사업자 대출 연체율 첫 1% 돌파",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224173011BSK",
-        "date": "2026-12-24T08:30:12.000Z"
+        "title": "우리은행, 베트남 현지법인서 10억 원대 금융사고",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612250041084Q7",
+        "date": "2026-12-24T15:41:11.000Z"
       },
       {
-        "title": "[비즈&] 신한은행, 배우 장나라와 '유기동물 사랑 나눔' 外",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH2026122417300094U",
-        "date": "2026-12-24T08:30:00.000Z"
+        "title": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225003929lvu",
+        "date": "2026-12-24T15:39:31.000Z"
       },
       {
-        "title": "제주 첫 상급종합병원…강남세브란스·이대목동 탈락",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224172844fq4",
-        "date": "2026-12-24T08:28:45.000Z"
+        "title": "비대면진료 시행 첫날…이용자도 의협도 \"불만\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225003554wFZ",
+        "date": "2026-12-24T15:35:55.000Z"
       },
       {
-        "title": "자산 불평등 요인 94%가 부동산…청년 격차 뚜렷",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224172616ASx",
-        "date": "2026-12-24T08:26:18.000Z"
+        "title": "[날씨] 성탄절 연휴 한파 속 서쪽 눈…서해안·제주 대설",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224234433f9o",
+        "date": "2026-12-24T14:44:35.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "한국종합기술, 양주용암 연료전지 발전사업 EPC 계약 체결",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24217",
+          "date": "2026-12-24T17:39:53.000Z"
+        },
+        {
           "title": "태조, 물망초에 1,000만원 후원금 전달",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24216",
           "date": "2026-12-24T15:59:44.000Z"
@@ -88,11 +93,6 @@
           "title": "“업계 달래기 나섰지만”…행안부, 하도급 평가 강행하나",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24200",
           "date": "2026-12-23T14:59:12.000Z"
-        },
-        {
-          "title": "인천역-온수역 지하화, 국가 종합계획 최종 반영",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24199",
-          "date": "2026-12-23T13:47:36.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-        "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T07:48:00.000Z"
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T15:31:12.000Z"
+      },
+      {
+        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T14:53:43.000Z"
       },
       {
         "title": "US and China agree to extend trade truce by six months",
         "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T04:50:47.000Z"
+        "date": "2026-12-24T14:25:11.000Z"
       },
       {
-        "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T04:06:39.000Z"
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+        "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T14:22:48.000Z"
       },
       {
-        "title": "Peru landslide death toll jumps as rescue efforts continue",
-        "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T03:38:18.000Z"
-      },
-      {
-        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T03:20:17.000Z"
+        "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+        "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T13:27:00.000Z"
       }
     ]
   }
