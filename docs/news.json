@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-24T21:11:12.187Z",
+  "updated": "2026-12-25T01:38:14.083Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "크리스마스 되면 온 나라 '들썩'…세계 곳곳의 독특한 연말 풍경",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261221160405tgS",
-        "date": "2026-12-24T21:00:03.000Z"
+        "title": "두쫀쿠 유행 얼마나 갔나…디저트 수명 '제각각'",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225103722iAF",
+        "date": "2026-12-25T01:37:23.000Z"
       },
       {
-        "title": "트럼프, 쿠바 공격 여부에 \"몇 주 안에 판단 내리겠다\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612250547060LH",
-        "date": "2026-12-24T20:47:09.000Z"
+        "title": "트럼프 \"반도체 통제법 세부사항 대통령에 달려\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225103702Rm4",
+        "date": "2026-12-25T01:37:04.000Z"
       },
       {
-        "title": "\"美대선 주자 선호도 공화 밴스 1위, 민주 해리스 선두\"…폴리티코 여론조사",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225045900iH2",
-        "date": "2026-12-24T19:59:01.000Z"
+        "title": "美, 군사훈련서 동맹국 캐나다 잇달아 배제",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225103415U8F",
+        "date": "2026-12-25T01:34:16.000Z"
       },
       {
-        "title": "뉴욕증시, 3대 지수 일제히 강세…'산타 랠리' 기대감",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225045642E3H",
-        "date": "2026-12-24T19:56:43.000Z"
+        "title": "[뉴스초점] 성탄절 연휴 '최강 한파' 덮친다…서해안 폭설",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225103339Rkr",
+        "date": "2026-12-25T01:33:40.000Z"
       },
       {
-        "title": "美, 군사훈련 2건서 동맹국 캐나다 배제",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225040034Vzn",
-        "date": "2026-12-24T19:00:35.000Z"
+        "title": "트럼프 \"대중 반도체 수출통제법, 서명할 것\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225103156Mjj",
+        "date": "2026-12-25T01:31:57.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Why talk of US military action against Cuba is growing",
-        "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T19:30:36.000Z"
+        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-25T01:21:15.000Z"
       },
       {
-        "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+        "title": "Australian mainland set for first white Christmas in 20 years",
+        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T23:45:25.000Z"
+      },
+      {
+        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
         "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T18:08:52.000Z"
+        "date": "2026-12-24T22:55:49.000Z"
       },
       {
-        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-        "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T17:33:06.000Z"
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T20:56:02.000Z"
       },
       {
-        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-        "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T17:14:35.000Z"
-      },
-      {
-        "title": "Belgium's king uses Christmas message to call for end to political crisis",
-        "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-24T16:58:08.000Z"
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-24T20:54:43.000Z"
       }
     ]
   }
