@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-26T19:19:46.563Z",
+  "updated": "2026-12-26T22:57:38.239Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
+      {
+        "title": "BBC 조명 받은 김민수, 3경기 연속골 폭발…레인저스 선두 질주",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227072702MR5",
+        "date": "2026-12-26T22:27:05.000Z"
+      },
+      {
+        "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76",
+        "date": "2026-12-26T22:01:04.000Z"
+      },
       {
         "title": "대구경북과학기술원도 '대법원장 탄핵소추 규탄' 의결",
         "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227035756lbk",
@@ -18,16 +28,6 @@
         "title": "엘니뇨 폭우 강타한 에콰도르…산사태로 최소 17명 사망",
         "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227012729mXV",
         "date": "2026-12-26T16:27:30.000Z"
-      },
-      {
-        "title": "경기 시흥 아파트서 화재…10대 여학생 숨져",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226230111WUu",
-        "date": "2026-12-26T14:01:12.000Z"
-      },
-      {
-        "title": "동국대 학생총회 출석 시작…내일은 중고생 집회",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226200825QSs",
-        "date": "2026-12-26T11:08:26.000Z"
       }
     ]
   },
@@ -102,6 +102,21 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T21:38:10.000Z"
+      },
+      {
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T20:45:16.000Z"
+      },
+      {
+        "title": "Watch: Landslide captured on CCTV in Indonesia",
+        "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T20:33:37.000Z"
+      },
+      {
         "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
         "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-26T19:03:59.000Z"
@@ -110,21 +125,6 @@
         "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
         "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-26T18:27:47.000Z"
-      },
-      {
-        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T18:18:43.000Z"
-      },
-      {
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T17:10:46.000Z"
-      },
-      {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T16:48:08.000Z"
       }
     ]
   }
