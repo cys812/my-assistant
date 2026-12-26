@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-25T21:28:53.980Z",
+  "updated": "2026-12-26T01:31:34.601Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "한반도 서해상 '별 모양' 미확인 현상…미군 기밀 영상 공개",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226054523eHN",
-        "date": "2026-12-25T20:45:24.000Z"
+        "title": "'빚투' 다시 늘어나나…신용융자 잔고 15거래일 연속 증가",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226102249ZY0",
+        "date": "2026-12-26T01:22:50.000Z"
       },
       {
-        "title": "핀란드 \"영공서 격추한 비행체, 러 순항미사일 가능성 매우 높아\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226011913Dt8",
-        "date": "2026-12-25T16:19:13.000Z"
+        "title": "코스피 외국인 비중 8개월 만에 최저…외국인 매도 릴레이",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226102101I0z",
+        "date": "2026-12-26T01:21:01.000Z"
       },
       {
-        "title": "'9년 전 발견' 새하얀 희귀 판다…야생 생존 확인 화제",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225222336pA5",
-        "date": "2026-12-25T15:02:04.000Z"
+        "title": "주유소 기름값 32주 연속 하락…서울 휘발유 1,850원대로",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226102027boX",
+        "date": "2026-12-26T01:20:28.000Z"
       },
       {
-        "title": "운전 중 의식 잃은 버스기사…비번 경찰관이 살렸다",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225215152xrX",
-        "date": "2026-12-25T12:51:53.000Z"
+        "title": "호떡·핫도그 줄줄이 올랐다…겨울 간식 가격 인상 행렬",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226101835N3Q",
+        "date": "2026-12-26T01:18:37.000Z"
       },
       {
-        "title": "충북 청주·충주서 구제역 추가 발생…151마리 양성",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225214052qrg",
-        "date": "2026-12-25T12:40:53.000Z"
+        "title": "노로바이러스 환자 7주 연속 증가세…봄까지 유행할 듯",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226101802vdg",
+        "date": "2026-12-26T01:18:03.000Z"
       }
     ]
   },
@@ -102,14 +102,14 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T01:15:47.000Z"
+      },
+      {
         "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
         "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-25T21:15:05.000Z"
-      },
-      {
-        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-25T21:14:34.000Z"
       },
       {
         "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
