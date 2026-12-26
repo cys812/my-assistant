@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-26T07:42:29.075Z",
+  "updated": "2026-12-26T14:47:49.700Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "\"잊지 않겠습니다\" 충북도청에 오송 참사 추모조형물 제막",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226161606PBY",
-        "date": "2026-12-26T07:16:08.000Z"
+        "title": "경기 시흥 아파트서 화재…10대 여학생 숨져",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226230111WUu",
+        "date": "2026-12-26T14:01:12.000Z"
       },
       {
-        "title": "AI로 얼굴 훔친 북한 해커들…4억달러 가상화폐 탈취",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226160844PMw",
-        "date": "2026-12-26T07:08:46.000Z"
+        "title": "동국대 학생총회 출석 시작…내일은 중고생 집회",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226200825QSs",
+        "date": "2026-12-26T11:08:26.000Z"
       },
       {
-        "title": "강유정 \"예술인 자녀돌봄센터, 비수도권으로 확대\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226160553zCS",
-        "date": "2026-12-26T07:05:55.000Z"
+        "title": "제주 산간 폭설…전국서 '고립·눈길사고' 속출",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226195958tK2",
+        "date": "2026-12-26T10:59:58.000Z"
       },
       {
-        "title": "[날씨] 올겨울 들어 가장 추워…호남·제주 곳곳 폭설",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226155241WKf",
-        "date": "2026-12-26T06:52:42.000Z"
+        "title": "[날씨] 내일도 강한 한파, 전국 눈…오후부터 중부 곳곳 함박눈",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612261939080WM",
+        "date": "2026-12-26T10:39:09.000Z"
       },
       {
-        "title": "\"추위 잊었어요\"…주말 도심 눈썰매장 북적",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226155209DEF",
-        "date": "2026-12-26T06:52:12.000Z"
+        "title": "최강 한파에 호남 폭설…내일은 수도권 함박눈",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226193100Xz6",
+        "date": "2026-12-26T10:31:02.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T13:50:26.000Z"
+      },
+      {
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T07:32:20.000Z"
+        "date": "2026-12-26T13:05:14.000Z"
+      },
+      {
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T12:10:29.000Z"
+      },
+      {
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T08:34:20.000Z"
       },
       {
         "title": "Al Jazeera network banned from operating in Pakistan",
         "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-26T07:05:51.000Z"
-      },
-      {
-        "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-        "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T05:23:39.000Z"
-      },
-      {
-        "title": "Japan's defence minister admits communication failures in soldier's death",
-        "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T05:10:00.000Z"
-      },
-      {
-        "title": "Rescuers search for survivors after deadly Ecuador landslides",
-        "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T03:50:18.000Z"
       }
     ]
   }
