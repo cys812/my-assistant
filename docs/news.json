@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-26T14:47:49.700Z",
+  "updated": "2026-12-26T19:19:46.563Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
+      {
+        "title": "대구경북과학기술원도 '대법원장 탄핵소추 규탄' 의결",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227035756lbk",
+        "date": "2026-12-26T18:57:57.000Z"
+      },
+      {
+        "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227014432lsx",
+        "date": "2026-12-26T16:44:32.000Z"
+      },
+      {
+        "title": "엘니뇨 폭우 강타한 에콰도르…산사태로 최소 17명 사망",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227012729mXV",
+        "date": "2026-12-26T16:27:30.000Z"
+      },
       {
         "title": "경기 시흥 아파트서 화재…10대 여학생 숨져",
         "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226230111WUu",
@@ -13,21 +28,6 @@
         "title": "동국대 학생총회 출석 시작…내일은 중고생 집회",
         "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226200825QSs",
         "date": "2026-12-26T11:08:26.000Z"
-      },
-      {
-        "title": "제주 산간 폭설…전국서 '고립·눈길사고' 속출",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226195958tK2",
-        "date": "2026-12-26T10:59:58.000Z"
-      },
-      {
-        "title": "[날씨] 내일도 강한 한파, 전국 눈…오후부터 중부 곳곳 함박눈",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612261939080WM",
-        "date": "2026-12-26T10:39:09.000Z"
-      },
-      {
-        "title": "최강 한파에 호남 폭설…내일은 수도권 함박눈",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226193100Xz6",
-        "date": "2026-12-26T10:31:02.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T19:03:59.000Z"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T18:27:47.000Z"
+      },
+      {
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T18:18:43.000Z"
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T17:10:46.000Z"
+      },
+      {
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T13:50:26.000Z"
-      },
-      {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T13:05:14.000Z"
-      },
-      {
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T12:10:29.000Z"
-      },
-      {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T08:34:20.000Z"
-      },
-      {
-        "title": "Al Jazeera network banned from operating in Pakistan",
-        "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T07:05:51.000Z"
+        "date": "2026-12-26T16:48:08.000Z"
       }
     ]
   }
