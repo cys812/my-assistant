@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-27T16:29:43.176Z",
+  "updated": "2026-12-27T20:54:37.250Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "고려대 세종캠·동아대·한동대, 대법원장 탄핵 규탄안 가결",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227235018se3",
-        "date": "2026-12-27T14:50:20.000Z"
+        "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228055128dI3",
+        "date": "2026-12-27T20:51:29.000Z"
       },
       {
-        "title": "동아대 학생총회…대법원장 탄핵소추 규탄 결의안 채택",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612272224434bV",
-        "date": "2026-12-27T13:24:43.000Z"
+        "title": "외식업체 '놀부' 회생 기각 확정…파산·청산 가능성 커져",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228055045taM",
+        "date": "2026-12-27T20:50:46.000Z"
       },
       {
-        "title": "한동대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227220743j13",
-        "date": "2026-12-27T13:07:46.000Z"
+        "title": "경기 용인 가구공장에서 불…대응 1단계 발령",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054949e7c",
+        "date": "2026-12-27T20:49:50.000Z"
       },
       {
-        "title": "인천 청천동 사거리서 차량 3대 충돌…4명 다쳐",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227214335pam",
-        "date": "2026-12-27T12:43:36.000Z"
+        "title": "포기하지 않은 '꼴찌'…SOOP, 창단 첫 '리버스 스윕' 달성",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054911kHN",
+        "date": "2026-12-27T20:49:11.000Z"
       },
       {
-        "title": "이 대통령 \"재경부 이어 금융위도 세종 이전…한은 이전 동의 믿어\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227213832gxT",
-        "date": "2026-12-27T12:38:32.000Z"
+        "title": "박지수 부상 투혼 빛났다…KB, 신한은행 꺾고 단독 1위",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054748qx7",
+        "date": "2026-12-27T20:47:49.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T16:28:24.000Z"
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T20:52:19.000Z"
+      },
+      {
+        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T19:07:14.000Z"
       },
       {
         "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
         "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T16:00:48.000Z"
+        "date": "2026-12-27T18:18:37.000Z"
       },
       {
-        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T15:37:15.000Z"
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T17:51:10.000Z"
       },
       {
-        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-        "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T13:34:38.000Z"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T12:01:12.000Z"
+        "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+        "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T16:40:24.000Z"
       }
     ]
   }
