@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-27T09:17:03.533Z",
+  "updated": "2026-12-27T16:29:43.176Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "\"몸값으로 마약 내놔\"…마약 배달 알자 인질 강도로 '돌변'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612271814520Uv",
-        "date": "2026-12-27T09:14:55.000Z"
+        "title": "고려대 세종캠·동아대·한동대, 대법원장 탄핵 규탄안 가결",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227235018se3",
+        "date": "2026-12-27T14:50:20.000Z"
       },
       {
-        "title": "대법관 증인 채택될까…'소추권 남용' 쟁점 격돌",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261227181328O60",
-        "date": "2026-12-27T09:13:31.000Z"
+        "title": "동아대 학생총회…대법원장 탄핵소추 규탄 결의안 채택",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612272224434bV",
+        "date": "2026-12-27T13:24:43.000Z"
       },
       {
-        "title": "고창 46㎝ 폭설…호남·제주서 고립·교통사고 속출",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612271812101KQ",
-        "date": "2026-12-27T09:12:11.000Z"
+        "title": "한동대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227220743j13",
+        "date": "2026-12-27T13:07:46.000Z"
       },
       {
-        "title": "[일요와이드] 연말 곳곳 군사 충돌…쿠바도 긴장 고조",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261227181100eS3",
-        "date": "2026-12-27T09:11:01.000Z"
+        "title": "인천 청천동 사거리서 차량 3대 충돌…4명 다쳐",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227214335pam",
+        "date": "2026-12-27T12:43:36.000Z"
       },
       {
-        "title": "경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612271808593ux",
-        "date": "2026-12-27T09:09:00.000Z"
+        "title": "이 대통령 \"재경부 이어 금융위도 세종 이전…한은 이전 동의 믿어\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227213832gxT",
+        "date": "2026-12-27T12:38:32.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "[기자수첩]월급 줄 결심",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24219",
+          "date": "2026-12-27T18:18:08.000Z"
+        },
+        {
           "title": "한국종합기술, 양주용암 연료전지 발전사업 EPC 계약 체결",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24217",
           "date": "2026-12-24T17:39:53.000Z"
@@ -88,11 +93,6 @@
           "title": "청년 설계·감리 교차 실적 100% 인정하자는 건엔협…“실익 있냐”",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24202",
           "date": "2026-12-23T16:02:57.000Z"
-        },
-        {
-          "title": "“업계 달래기 나섰지만”…행안부, 하도급 평가 강행하나",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24200",
-          "date": "2026-12-23T14:59:12.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T09:13:58.000Z"
-      },
-      {
-        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T08:33:11.000Z"
-      },
-      {
-        "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T07:26:19.000Z"
-      },
-      {
-        "title": "Hezbollah's top military commander killed in Israeli air strike",
+        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
         "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T06:48:17.000Z"
+        "date": "2026-12-27T16:28:24.000Z"
       },
       {
-        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-        "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T00:03:03.000Z"
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T16:00:48.000Z"
+      },
+      {
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T15:37:15.000Z"
+      },
+      {
+        "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T13:34:38.000Z"
+      },
+      {
+        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T12:01:12.000Z"
       }
     ]
   }
