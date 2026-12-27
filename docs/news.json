@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-26T22:57:38.239Z",
+  "updated": "2026-12-27T02:22:06.444Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "BBC 조명 받은 김민수, 3경기 연속골 폭발…레인저스 선두 질주",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227072702MR5",
-        "date": "2026-12-26T22:27:05.000Z"
+        "title": "경의중앙선 배차간격 줄인다…\"최대 9분 단축\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612271121382f1",
+        "date": "2026-12-27T02:21:41.000Z"
       },
       {
-        "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76",
-        "date": "2026-12-26T22:01:04.000Z"
+        "title": "아르헨서 차량탈취 가담 9세 쌍둥이, 할머니가 경찰에 넘겨",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227112034EA9",
+        "date": "2026-12-27T02:20:34.000Z"
       },
       {
-        "title": "대구경북과학기술원도 '대법원장 탄핵소추 규탄' 의결",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227035756lbk",
-        "date": "2026-12-26T18:57:57.000Z"
+        "title": "美플로리다서 여성·아동 4명 피살…용의자 \"내 가족 살해\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227111541CGs",
+        "date": "2026-12-27T02:15:42.000Z"
       },
       {
-        "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227014432lsx",
-        "date": "2026-12-26T16:44:32.000Z"
+        "title": "VAR에 날아간 양현준 선제골…셀틱, 머더웰과 1-1 무승부",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227111218PAn",
+        "date": "2026-12-27T02:12:18.000Z"
       },
       {
-        "title": "엘니뇨 폭우 강타한 에콰도르…산사태로 최소 17명 사망",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227012729mXV",
-        "date": "2026-12-26T16:27:30.000Z"
+        "title": "김민석, 당원들에 \"대법원장 탄핵은 시대적 책무\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227111152wfK",
+        "date": "2026-12-27T02:11:53.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T00:40:13.000Z"
+      },
+      {
         "title": "Hezbollah's top military commander targeted in air strike, Israel says",
         "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T21:38:10.000Z"
+        "date": "2026-12-27T00:38:41.000Z"
       },
       {
-        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T20:45:16.000Z"
+        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T00:03:03.000Z"
       },
       {
-        "title": "Watch: Landslide captured on CCTV in Indonesia",
-        "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T20:33:37.000Z"
+        "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+        "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T23:06:43.000Z"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T19:03:59.000Z"
-      },
-      {
-        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-26T18:27:47.000Z"
+        "title": "Korean food is having a global moment - but is struggling at home",
+        "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-26T23:05:52.000Z"
       }
     ]
   }
