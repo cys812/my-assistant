@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-28T00:48:45.857Z",
+  "updated": "2026-12-28T07:53:49.314Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "'성탄절 참변' 삼남매 발인…마을 주민들 눈물로 배웅",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228094515YFg",
-        "date": "2026-12-28T00:45:17.000Z"
+        "title": "이정현, 데뷔 6년만에 정상…올스타전 투표서 첫 1위",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228165144i0H",
+        "date": "2026-12-28T07:51:44.000Z"
       },
       {
-        "title": "친청계 이성윤, 김민석 징계심의 앞두고 \"같은 잣대 적용해야\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228094142kTS",
-        "date": "2026-12-28T00:41:43.000Z"
+        "title": "코스피 2% 급락 마감…'美 반도체 규제' 타격",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228165101Pd9",
+        "date": "2026-12-28T07:51:02.000Z"
       },
       {
-        "title": "내린 눈 얼어 '빙판' 주의…올해 마지막 날 눈비",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228094118lqj",
-        "date": "2026-12-28T00:41:19.000Z"
+        "title": "탄핵심판 첫 절차 앞두고 여론전 고삐…김민석 징계 심사",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612281649343uw",
+        "date": "2026-12-28T07:49:35.000Z"
       },
       {
-        "title": "전현무 \"대상 주기 싫으면 얘기를 하지\"…연예대상 소감 뒷말",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228094004nRW",
-        "date": "2026-12-28T00:40:04.000Z"
+        "title": "트럼프 \"쿠바 성공적 공습…드론 미사일 제거\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228164610VWu",
+        "date": "2026-12-28T07:46:13.000Z"
       },
       {
-        "title": "꽁꽁 싸맨 시민들…출근길 도로 곳곳 '얼음판'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228093847tlI",
-        "date": "2026-12-28T00:38:48.000Z"
+        "title": "원주서 수원까지 108㎞…'마약 운전' 30대 징역형",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228164305fE6",
+        "date": "2026-12-28T07:43:06.000Z"
       }
     ]
   },
@@ -70,6 +70,16 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "총 6,794억원대 서해선-경부고속선 연결사업 기본계획 고시 완료",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24221",
+          "date": "2026-12-28T13:32:27.000Z"
+        },
+        {
+          "title": "[2026 엔지니어링 9대 이슈] 선금은 줄고 책임은 늘었다",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24220",
+          "date": "2026-12-28T10:47:41.000Z"
+        },
+        {
           "title": "[기자수첩]월급 줄 결심",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24219",
           "date": "2026-12-27T18:18:08.000Z"
@@ -83,16 +93,6 @@
           "title": "태조, 물망초에 1,000만원 후원금 전달",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24216",
           "date": "2026-12-24T15:59:44.000Z"
-        },
-        {
-          "title": "도로기술사회, 취약계층에 후원금 전달",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24207",
-          "date": "2026-12-23T18:11:13.000Z"
-        },
-        {
-          "title": "청년 설계·감리 교차 실적 100% 인정하자는 건엔협…“실익 있냐”",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24202",
-          "date": "2026-12-23T16:02:57.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T22:37:54.000Z"
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T07:07:03.000Z"
       },
       {
-        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T21:55:31.000Z"
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T03:37:58.000Z"
       },
       {
         "title": "Serbia's student-led movement declares victory in presidential election",
         "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T21:08:48.000Z"
+        "date": "2026-12-28T03:10:33.000Z"
       },
       {
-        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-        "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T19:07:14.000Z"
+        "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T01:13:42.000Z"
       },
       {
-        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T17:51:10.000Z"
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T23:05:52.000Z"
       }
     ]
   }
