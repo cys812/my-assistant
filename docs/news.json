@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-27T20:54:37.250Z",
+  "updated": "2026-12-28T00:48:45.857Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228055128dI3",
-        "date": "2026-12-27T20:51:29.000Z"
+        "title": "'성탄절 참변' 삼남매 발인…마을 주민들 눈물로 배웅",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228094515YFg",
+        "date": "2026-12-28T00:45:17.000Z"
       },
       {
-        "title": "외식업체 '놀부' 회생 기각 확정…파산·청산 가능성 커져",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228055045taM",
-        "date": "2026-12-27T20:50:46.000Z"
+        "title": "친청계 이성윤, 김민석 징계심의 앞두고 \"같은 잣대 적용해야\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228094142kTS",
+        "date": "2026-12-28T00:41:43.000Z"
       },
       {
-        "title": "경기 용인 가구공장에서 불…대응 1단계 발령",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054949e7c",
-        "date": "2026-12-27T20:49:50.000Z"
+        "title": "내린 눈 얼어 '빙판' 주의…올해 마지막 날 눈비",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228094118lqj",
+        "date": "2026-12-28T00:41:19.000Z"
       },
       {
-        "title": "포기하지 않은 '꼴찌'…SOOP, 창단 첫 '리버스 스윕' 달성",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054911kHN",
-        "date": "2026-12-27T20:49:11.000Z"
+        "title": "전현무 \"대상 주기 싫으면 얘기를 하지\"…연예대상 소감 뒷말",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228094004nRW",
+        "date": "2026-12-28T00:40:04.000Z"
       },
       {
-        "title": "박지수 부상 투혼 빛났다…KB, 신한은행 꺾고 단독 1위",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228054748qx7",
-        "date": "2026-12-27T20:47:49.000Z"
+        "title": "꽁꽁 싸맨 시민들…출근길 도로 곳곳 '얼음판'",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228093847tlI",
+        "date": "2026-12-28T00:38:48.000Z"
       }
     ]
   },
@@ -102,9 +102,19 @@
     "source": "BBC World",
     "items": [
       {
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T22:37:54.000Z"
+      },
+      {
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-27T21:55:31.000Z"
+      },
+      {
         "title": "Serbia's student-led movement declares victory in presidential election",
         "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T20:52:19.000Z"
+        "date": "2026-12-27T21:08:48.000Z"
       },
       {
         "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -112,19 +122,9 @@
         "date": "2026-12-27T19:07:14.000Z"
       },
       {
-        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T18:18:37.000Z"
-      },
-      {
         "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-27T17:51:10.000Z"
-      },
-      {
-        "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-        "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T16:40:24.000Z"
       }
     ]
   }
