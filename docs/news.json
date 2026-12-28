@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-28T07:53:49.314Z",
+  "updated": "2026-12-28T18:47:59.776Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "이정현, 데뷔 6년만에 정상…올스타전 투표서 첫 1위",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228165144i0H",
-        "date": "2026-12-28T07:51:44.000Z"
+        "title": "가습기살균제 사망자 위자료 4억원…가족도 배상",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261229022030Wjj",
+        "date": "2026-12-28T17:20:31.000Z"
       },
       {
-        "title": "코스피 2% 급락 마감…'美 반도체 규제' 타격",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228165101Pd9",
-        "date": "2026-12-28T07:51:02.000Z"
+        "title": "콜롬비아·아르헨 등 중남미 우파 \"美행동 지지\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261229021230ePA",
+        "date": "2026-12-28T17:12:30.000Z"
       },
       {
-        "title": "탄핵심판 첫 절차 앞두고 여론전 고삐…김민석 징계 심사",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612281649343uw",
-        "date": "2026-12-28T07:49:35.000Z"
+        "title": "쿠바 대통령 \"공습 제한적…확전 피하되 침략격퇴\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261229021039PSe",
+        "date": "2026-12-28T17:10:40.000Z"
       },
       {
-        "title": "트럼프 \"쿠바 성공적 공습…드론 미사일 제거\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261228164610VWu",
-        "date": "2026-12-28T07:46:13.000Z"
+        "title": "쿠바, 미국과 단교 선언…\"외교관 추방할 것\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261229020732mjg",
+        "date": "2026-12-28T17:07:33.000Z"
       },
       {
-        "title": "원주서 수원까지 108㎞…'마약 운전' 30대 징역형",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261228164305fE6",
-        "date": "2026-12-28T07:43:06.000Z"
+        "title": "트럼프, 쿠바 공습 후 첫 회견…\"미 본토 위협\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261229020702yjz",
+        "date": "2026-12-28T17:07:03.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "위례-과천선 민간투자건설사업, 제 3자 제안공고 '가시화'",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24222",
+          "date": "2026-12-28T17:46:55.000Z"
+        },
+        {
           "title": "총 6,794억원대 서해선-경부고속선 연결사업 기본계획 고시 완료",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24221",
           "date": "2026-12-28T13:32:27.000Z"
@@ -88,11 +93,6 @@
           "title": "한국종합기술, 양주용암 연료전지 발전사업 EPC 계약 체결",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24217",
           "date": "2026-12-24T17:39:53.000Z"
-        },
-        {
-          "title": "태조, 물망초에 1,000만원 후원금 전달",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24216",
-          "date": "2026-12-24T15:59:44.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-28T07:07:03.000Z"
+        "title": "Why has the US struck Cuba and what do we know so far?",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T16:36:02.000Z"
       },
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-28T03:37:58.000Z"
+        "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T14:47:15.000Z"
       },
       {
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-28T03:10:33.000Z"
+        "title": "Why has the US launched an attack on Cuba?",
+        "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T14:19:07.000Z"
       },
       {
-        "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-28T01:13:42.000Z"
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T12:07:00.000Z"
       },
       {
-        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-27T23:05:52.000Z"
+        "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+        "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-28T10:58:53.000Z"
       }
     ]
   }
