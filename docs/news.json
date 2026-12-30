@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-29T23:18:31.291Z",
+  "updated": "2026-12-30T03:40:16.168Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[날씨] 오늘 이맘때 연말 추위…내일 눈비 오고 매서운 한파",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230081005Ipq",
-        "date": "2026-12-29T23:10:06.000Z"
+        "title": "[뉴스초점] 김정은 '쿠바 공습' 비판…\"트럼프엔 좋은 감정\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230122857rgY",
+        "date": "2026-12-30T03:28:59.000Z"
       },
       {
-        "title": "11월 산업생산 0.6% 반등…소매판매 두 달째 감소",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202612300808355k8",
-        "date": "2026-12-29T23:08:36.000Z"
+        "title": "무한반복 'AI비서'에 제동…\"민원 3회 반복하면 상담 종료\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261230122649hAk",
+        "date": "2026-12-30T03:26:50.000Z"
       },
       {
-        "title": "악뮤·공유, 아픈 어린이 위해 각각 1억원 기부",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230080833eph",
-        "date": "2026-12-29T23:08:35.000Z"
+        "title": "일몰법 시한 임박…\"처리 협조하라\"vs\"탄핵 취소부터\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230122601v8L",
+        "date": "2026-12-30T03:26:01.000Z"
       },
       {
-        "title": "열나고 기침하는데 감기일까, 독감일까? [출근길인터뷰]",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230080657EHb",
-        "date": "2026-12-29T23:06:59.000Z"
+        "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20261230122228ASk",
+        "date": "2026-12-30T03:22:29.000Z"
       },
       {
-        "title": "미 쿠바 공습에 마가도 '부글'…\"우리 모두 속았다\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261230080608S9b",
-        "date": "2026-12-29T23:06:11.000Z"
+        "title": "전국 대학서 막바지 학생총회…새해에도 지속 전망",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202612301218079yu",
+        "date": "2026-12-30T03:18:08.000Z"
       }
     ]
   },
@@ -70,29 +70,29 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "울산항만공사, 울산항역 유휴부지 사업자 재모집",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24242",
+          "date": "2026-12-30T11:48:50.000Z"
+        },
+        {
+          "title": "LX공사, 영업적자 77% 감소…정상화 눈앞",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24241",
+          "date": "2026-12-30T11:20:53.000Z"
+        },
+        {
+          "title": "“건설사고 사망자, 34% 줄었다”",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24240",
+          "date": "2026-12-30T10:44:43.000Z"
+        },
+        {
+          "title": "삼안, CM·설계 3건 수주 예약…100억원대 실적 추가 기대",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24239",
+          "date": "2026-12-30T09:06:41.000Z"
+        },
+        {
           "title": "연구기관 투자 세제 지원법, 국회 본회의 통과",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24238",
           "date": "2026-12-29T18:07:44.000Z"
-        },
-        {
-          "title": "항만배후단지 불법전대 차단법 나올까",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24237",
-          "date": "2026-12-29T17:56:17.000Z"
-        },
-        {
-          "title": "3분기 건설 계약액 77조원…공공부문 순수토목은 30% 감소",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24236",
-          "date": "2026-12-29T16:58:23.000Z"
-        },
-        {
-          "title": "포천~철원 고속도로 예타 통과…총사업비 1조3,394억원",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24235",
-          "date": "2026-12-29T16:15:31.000Z"
-        },
-        {
-          "title": "새만금개발청, AI 특화 시범도시 구체화",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24232",
-          "date": "2026-12-29T13:51:55.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+        "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+        "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-30T03:31:51.000Z"
+      },
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-30T03:24:29.000Z"
+      },
+      {
+        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
         "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-29T22:06:58.000Z"
-      },
-      {
-        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-        "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-29T21:34:32.000Z"
-      },
-      {
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-29T20:40:58.000Z"
-      },
-      {
-        "title": "Why has the US struck Cuba and what do we know so far?",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-29T19:26:38.000Z"
+        "date": "2026-12-30T02:28:36.000Z"
       },
       {
         "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
         "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-29T17:54:00.000Z"
+        "date": "2026-12-30T02:07:07.000Z"
+      },
+      {
+        "title": "Cuba backlash puts distance between US and European allies",
+        "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-30T01:33:11.000Z"
       }
     ]
   }
