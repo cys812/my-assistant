@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-31T15:38:08.426Z",
+  "updated": "2026-12-31T21:46:03.021Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "반환점 향하는 이 대통령…3년차 민생 가속 페달",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002534p01",
-        "date": "2026-12-31T15:25:34.000Z"
+        "title": "[날씨] 새해 첫날 체감 -20℃ 안팎 한파…서쪽 곳곳 대설특보",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101063759zx6",
+        "date": "2026-12-31T21:38:00.000Z"
       },
       {
-        "title": "[영상구성] '붉은 양의 해' 2027년 출발…새해인사",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002353g9U",
-        "date": "2026-12-31T15:23:55.000Z"
+        "title": "\"올해는 꼭 끊는다\"…새해 금연 첫 사흘 넘기려면",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101063054M38",
+        "date": "2026-12-31T21:30:56.000Z"
       },
       {
-        "title": "희망 안고 새해 카운트다운…종로 보신각 시민 북적",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002246PDt",
-        "date": "2026-12-31T15:22:49.000Z"
+        "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101063006oY0",
+        "date": "2026-12-31T21:30:08.000Z"
       },
       {
-        "title": "[현장영상] 2027년 정미년 새해 맞이…보신각 '제야의 종' 타종행사",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101001419z0I",
-        "date": "2026-12-31T15:14:21.000Z"
+        "title": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 '고심'",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101062941s8Z",
+        "date": "2026-12-31T21:29:44.000Z"
       },
       {
-        "title": "[현장영상] \"반갑다, 2027년\"…서울 곳곳 새해맞이 행사",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101000922EVF",
-        "date": "2026-12-31T15:09:23.000Z"
+        "title": "\"신사업 중심 핀셋 쇄신\" 2026년 재계 키워드",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202701010628228VA",
+        "date": "2026-12-31T21:28:22.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Why has the US banned Chinese cars?",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T15:16:36.000Z"
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T21:12:28.000Z"
       },
       {
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T21:09:02.000Z"
+      },
+      {
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T14:55:56.000Z"
+        "date": "2026-12-31T20:15:31.000Z"
       },
       {
         "title": "California's Rose Parade postponed for first time ever over relentless storm",
         "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T14:48:18.000Z"
+        "date": "2026-12-31T18:59:27.000Z"
       },
       {
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T13:29:33.000Z"
-      },
-      {
-        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T12:33:17.000Z"
+        "date": "2026-12-31T17:53:40.000Z"
       }
     ]
   }
