@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-31T07:11:58.923Z",
+  "updated": "2026-12-31T15:38:08.426Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "구조 출동했다가…순찰차로 60대 여성 친 경찰관 송치",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231161047ZCj",
-        "date": "2026-12-31T07:10:47.000Z"
+        "title": "반환점 향하는 이 대통령…3년차 민생 가속 페달",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002534p01",
+        "date": "2026-12-31T15:25:34.000Z"
       },
       {
-        "title": "\"아가야, 행복하렴\"…아기 엄마 손편지에 이웃들도 화답",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231160959rkq",
-        "date": "2026-12-31T07:10:00.000Z"
+        "title": "[영상구성] '붉은 양의 해' 2027년 출발…새해인사",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002353g9U",
+        "date": "2026-12-31T15:23:55.000Z"
       },
       {
-        "title": "내 손안의 궁궐 해설사…경복궁에 AI 서비스 도입",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231160907DCB",
-        "date": "2026-12-31T07:09:08.000Z"
+        "title": "희망 안고 새해 카운트다운…종로 보신각 시민 북적",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101002246PDt",
+        "date": "2026-12-31T15:22:49.000Z"
       },
       {
-        "title": "하메네이 \"내가 살해되면 호르무즈 봉쇄\"…'작전계획 110' 내용은",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231160719SKi",
-        "date": "2026-12-31T07:07:20.000Z"
+        "title": "[현장영상] 2027년 정미년 새해 맞이…보신각 '제야의 종' 타종행사",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101001419z0I",
+        "date": "2026-12-31T15:14:21.000Z"
       },
       {
-        "title": "홍성 냉동창고 화재…소방 대응 1단계 발령 진화중",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20261231160322iOf",
-        "date": "2026-12-31T07:03:23.000Z"
+        "title": "[현장영상] \"반갑다, 2027년\"…서울 곳곳 새해맞이 행사",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101000922EVF",
+        "date": "2026-12-31T15:09:23.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "New year ceasefire between Russia and Ukraine appears to hold",
+        "title": "Why has the US banned Chinese cars?",
+        "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T15:16:36.000Z"
+      },
+      {
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
         "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T06:49:42.000Z"
-      },
-      {
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T06:32:41.000Z"
-      },
-      {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T05:26:06.000Z"
+        "date": "2026-12-31T14:55:56.000Z"
       },
       {
         "title": "California's Rose Parade postponed for first time ever over relentless storm",
         "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T02:19:56.000Z"
+        "date": "2026-12-31T14:48:18.000Z"
       },
       {
-        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-        "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T01:52:39.000Z"
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T13:29:33.000Z"
+      },
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T12:33:17.000Z"
       }
     ]
   }
