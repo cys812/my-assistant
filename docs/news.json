@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-31T21:46:03.021Z",
+  "updated": "2027-01-01T02:32:43.243Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "[날씨] 새해 첫날 체감 -20℃ 안팎 한파…서쪽 곳곳 대설특보",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101063759zx6",
-        "date": "2026-12-31T21:38:00.000Z"
+        "title": "\"이별 통보에 화나서\"…여자 고교생 감금·폭행 30대 구속 송치",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101113116MIC",
+        "date": "2027-01-01T02:31:17.000Z"
       },
       {
-        "title": "\"올해는 꼭 끊는다\"…새해 금연 첫 사흘 넘기려면",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101063054M38",
-        "date": "2026-12-31T21:30:56.000Z"
+        "title": "日언론 \"이번 달 한일국방장관 회담 조율 중\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101112332nnF",
+        "date": "2027-01-01T02:23:34.000Z"
       },
       {
-        "title": "트럼프 \"쿠바 드론, 내 별장 닿을 수 있어…위험하진 않아\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101063006oY0",
-        "date": "2026-12-31T21:30:08.000Z"
+        "title": "새해 첫날 강추위…서울 오늘 체감 영하 23도",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH202701011119497Cg",
+        "date": "2027-01-01T02:19:49.000Z"
       },
       {
-        "title": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 '고심'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101062941s8Z",
-        "date": "2026-12-31T21:29:44.000Z"
+        "title": "'NBA 도전' 이현중, 새해 첫날부터 '3점슛 4방'",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101111045igU",
+        "date": "2027-01-01T02:10:46.000Z"
       },
       {
-        "title": "\"신사업 중심 핀셋 쇄신\" 2026년 재계 키워드",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202701010628228VA",
-        "date": "2026-12-31T21:28:22.000Z"
+        "title": "[이시각헤드라인] 토요일와이드 (11시)",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101111027lCK",
+        "date": "2027-01-01T02:10:27.000Z"
       }
     ]
   },
@@ -70,6 +70,11 @@
       "source": "엔지니어링데일리",
       "items": [
         {
+          "title": "[신년사]산업의 성숙을 이끄는 전문언론으로",
+          "link": "http://www.engdaily.com/news/articleView.html?idxno=24257",
+          "date": "2027-01-01T09:47:32.000Z"
+        },
+        {
           "title": "경의중앙선 운정~야당 지하화사업 조건부 확정",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24255",
           "date": "2026-12-31T14:13:14.000Z"
@@ -88,11 +93,6 @@
           "title": "철도공단, 일산선 화정·원당역 개량 완료",
           "link": "http://www.engdaily.com/news/articleView.html?idxno=24249",
           "date": "2026-12-30T15:26:24.000Z"
-        },
-        {
-          "title": "인천 구월2지구, 실시설계 경제성 검토 착수",
-          "link": "http://www.engdaily.com/news/articleView.html?idxno=24248",
-          "date": "2026-12-30T15:15:23.000Z"
         }
       ]
     }
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T21:12:28.000Z"
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T01:43:18.000Z"
       },
       {
-        "title": "'The toughest year for Cubans' - BBC reports from Havana",
-        "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T21:09:02.000Z"
+        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T01:08:55.000Z"
       },
       {
-        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T20:15:31.000Z"
+        "title": "South Africans turn to drones to help tackle sky-high crime rate",
+        "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T00:38:44.000Z"
       },
       {
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T18:59:27.000Z"
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T23:49:15.000Z"
       },
       {
-        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T17:53:40.000Z"
+        "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+        "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-31T22:01:34.000Z"
       }
     ]
   }
