@@ -1,33 +1,33 @@
 {
-  "updated": "2027-01-01T18:06:09.533Z",
+  "updated": "2027-01-01T23:28:44.615Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "미 정보당국 \"쿠바, 중국 지원 받아 군사용 드론 개발\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202701020239262ry",
-        "date": "2027-01-01T17:39:28.000Z"
+        "title": "[속보] 이스라엘군 \"美와 대이란 연합작전…핵프로그램 저지 목적\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270102082731UmU",
+        "date": "2027-01-01T23:27:32.000Z"
       },
       {
-        "title": "영국, 2009년생부터 담배 못 산다…\"흡연 없는 세대\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270102012548TKp",
-        "date": "2027-01-01T16:25:49.000Z"
+        "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270102082643sz8",
+        "date": "2027-01-01T23:26:44.000Z"
       },
       {
-        "title": "트럼프 \"2027년은 미국 역사상 가장 위대한 해\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR202701020035165iK",
-        "date": "2027-01-01T15:35:17.000Z"
+        "title": "[속보] 美·이스라엘, 새해 첫날 이란 공격 재개",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH2027010208151083Q",
+        "date": "2027-01-01T23:15:10.000Z"
       },
       {
-        "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101233745q06",
-        "date": "2027-01-01T14:37:45.000Z"
+        "title": "[속보] AFP \"이란 테헤란·제2도시 마슈하드서 폭발음\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270102081128j54",
+        "date": "2027-01-01T23:11:31.000Z"
       },
       {
-        "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101224549rJI",
-        "date": "2027-01-01T13:45:49.000Z"
+        "title": "[속보] 테헤란서 폭발음 들린 후 이란 방공망 가동",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202701020754225XK",
+        "date": "2027-01-01T22:54:24.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T17:37:50.000Z"
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T23:06:33.000Z"
       },
       {
-        "title": "Powerful storm threatens second tornado near Los Angeles",
-        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T16:37:30.000Z"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T16:22:45.000Z"
+        "date": "2027-01-01T22:20:53.000Z"
       },
       {
-        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-        "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T15:21:46.000Z"
+        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T21:48:47.000Z"
       },
       {
-        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-        "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T14:39:55.000Z"
+        "title": "Truck explosion in New York City injures eight people",
+        "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T20:38:39.000Z"
+      },
+      {
+        "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T19:52:32.000Z"
       }
     ]
   }
