@@ -1,33 +1,33 @@
 {
-  "updated": "2027-01-01T10:05:59.894Z",
+  "updated": "2027-01-01T18:06:09.533Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "中 신형 이지스급 구축함 공개…서해서 실전훈련",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183700RG8",
-        "date": "2027-01-01T09:37:01.000Z"
+        "title": "미 정보당국 \"쿠바, 중국 지원 받아 군사용 드론 개발\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202701020239262ry",
+        "date": "2027-01-01T17:39:28.000Z"
       },
       {
-        "title": "프로농구 DB, LG 꺾고 4연패 탈출…현대모비스, SK에 대승",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183405JYf",
-        "date": "2027-01-01T09:34:07.000Z"
+        "title": "영국, 2009년생부터 담배 못 산다…\"흡연 없는 세대\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270102012548TKp",
+        "date": "2027-01-01T16:25:49.000Z"
       },
       {
-        "title": "中 헝다 본토 법인 파산…비구이위안도 외채 상환 중단",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183315WNa",
-        "date": "2027-01-01T09:33:16.000Z"
+        "title": "트럼프 \"2027년은 미국 역사상 가장 위대한 해\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR202701020035165iK",
+        "date": "2027-01-01T15:35:17.000Z"
       },
       {
-        "title": "文, 김민석 만나 '통합' 강조…\"당내 분란에 경제 성과 묻혀\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101180921Hnr",
-        "date": "2027-01-01T09:09:22.000Z"
+        "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101233745q06",
+        "date": "2027-01-01T14:37:45.000Z"
       },
       {
-        "title": "[뉴스초점] 미, 쿠바 이어 이란 재공격 저울질…2027년 세계정세는?",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101180641oQb",
-        "date": "2027-01-01T09:06:43.000Z"
+        "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101224549rJI",
+        "date": "2027-01-01T13:45:49.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T07:50:49.000Z"
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T17:37:50.000Z"
       },
       {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T07:43:07.000Z"
-      },
-      {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T06:13:43.000Z"
-      },
-      {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T04:10:27.000Z"
-      },
-      {
-        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "title": "Powerful storm threatens second tornado near Los Angeles",
         "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T02:52:11.000Z"
+        "date": "2027-01-01T16:37:30.000Z"
+      },
+      {
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T16:22:45.000Z"
+      },
+      {
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T15:21:46.000Z"
+      },
+      {
+        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+        "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T14:39:55.000Z"
       }
     ]
   }
