@@ -1,33 +1,33 @@
 {
-  "updated": "2027-01-01T02:32:43.243Z",
+  "updated": "2027-01-01T10:05:59.894Z",
   "domestic": {
     "label": "주요 · 연합뉴스TV",
     "source": "연합뉴스TV 최신기사",
     "items": [
       {
-        "title": "\"이별 통보에 화나서\"…여자 고교생 감금·폭행 30대 구속 송치",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101113116MIC",
-        "date": "2027-01-01T02:31:17.000Z"
+        "title": "中 신형 이지스급 구축함 공개…서해서 실전훈련",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183700RG8",
+        "date": "2027-01-01T09:37:01.000Z"
       },
       {
-        "title": "日언론 \"이번 달 한일국방장관 회담 조율 중\"",
-        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101112332nnF",
-        "date": "2027-01-01T02:23:34.000Z"
+        "title": "프로농구 DB, LG 꺾고 4연패 탈출…현대모비스, SK에 대승",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183405JYf",
+        "date": "2027-01-01T09:34:07.000Z"
       },
       {
-        "title": "새해 첫날 강추위…서울 오늘 체감 영하 23도",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH202701011119497Cg",
-        "date": "2027-01-01T02:19:49.000Z"
+        "title": "中 헝다 본토 법인 파산…비구이위안도 외채 상환 중단",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101183315WNa",
+        "date": "2027-01-01T09:33:16.000Z"
       },
       {
-        "title": "'NBA 도전' 이현중, 새해 첫날부터 '3점슛 4방'",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101111045igU",
-        "date": "2027-01-01T02:10:46.000Z"
+        "title": "文, 김민석 만나 '통합' 강조…\"당내 분란에 경제 성과 묻혀\"",
+        "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101180921Hnr",
+        "date": "2027-01-01T09:09:22.000Z"
       },
       {
-        "title": "[이시각헤드라인] 토요일와이드 (11시)",
-        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101111027lCK",
-        "date": "2027-01-01T02:10:27.000Z"
+        "title": "[뉴스초점] 미, 쿠바 이어 이란 재공격 저울질…2027년 세계정세는?",
+        "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101180641oQb",
+        "date": "2027-01-01T09:06:43.000Z"
       }
     ]
   },
@@ -102,29 +102,29 @@
     "source": "BBC World",
     "items": [
       {
-        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
         "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T01:43:18.000Z"
+        "date": "2027-01-01T07:50:49.000Z"
       },
       {
-        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T01:08:55.000Z"
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T07:43:07.000Z"
       },
       {
-        "title": "South Africans turn to drones to help tackle sky-high crime rate",
-        "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-        "date": "2027-01-01T00:38:44.000Z"
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T06:13:43.000Z"
       },
       {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T23:49:15.000Z"
+        "date": "2027-01-01T04:10:27.000Z"
       },
       {
-        "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-        "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-31T22:01:34.000Z"
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "date": "2027-01-01T02:52:11.000Z"
       }
     ]
   }
